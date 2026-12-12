@@ -31,7 +31,10 @@
   "fr": {
     "hero": {
       "title": "Parage Naturel",
-      "intro": "Un programme de soin des sabots holistique fondé sur le modèle du cheval sauvage."
+      "intro": "Un programme de soin des sabots holistique fondé sur le modèle du cheval sauvage.",
+      "image": {
+        "src": "/images/chevaux-chemin-rutle.jpg"
+      }
     },
     "blocks": [
       {

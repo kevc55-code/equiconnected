@@ -75,42 +75,42 @@ export default function NewsletterForm({ locale }: { locale: Locale }) {
 
   const done = status === 'success' || status === 'already'
 
+  // Laid out like the original Horse naturally footer form: e-mail field,
+  // consent box, full-width white "S'abonner" button.
   return (
-    <form className="flex flex-col gap-2" onSubmit={handleSubmit}>
-      <div className="flex items-center gap-2">
-        <label htmlFor="newsletter-email" className="text-white font-semibold text-sm">
-          {t.newsletterLabel}
-        </label>
-        <input
-          id="newsletter-email"
-          name="email"
-          type="email"
-          required
-          disabled={done || status === 'loading'}
-          placeholder={t.emailPlaceholder}
-          className="rounded px-3 py-2 text-sm text-ink w-56 outline-none disabled:opacity-70"
-        />
-        <button
-          type="submit"
-          disabled={done || status === 'loading'}
-          className="bg-amber-400 hover:bg-amber-300 transition-colors text-brand-darker font-bold text-sm px-4 py-2 rounded disabled:opacity-70"
-        >
-          {status === 'loading' ? t.subscribing : t.ok}
-        </button>
-      </div>
+    <form className="flex flex-col gap-3" onSubmit={handleSubmit}>
+      <label htmlFor="newsletter-email" className="sr-only">
+        {t.newsletterLabel}
+      </label>
+      <input
+        id="newsletter-email"
+        name="email"
+        type="email"
+        required
+        disabled={done || status === 'loading'}
+        placeholder={t.emailPlaceholder}
+        className="w-full border border-ink/20 bg-white px-2 py-1.5 text-sm text-ink outline-none focus:border-brand-darker disabled:opacity-70"
+      />
       {!done ? (
-        <label className="flex items-start gap-2 text-xs text-white/80 max-w-md cursor-pointer">
-          <input name="consent" type="checkbox" required className="mt-0.5" />
+        <label className="flex items-start gap-2 text-xs font-bold text-white cursor-pointer">
+          <input name="consent" type="checkbox" required className="mt-0.5 accent-brand-darker" />
           <span>
             {t.newsletterConsent}{' '}
-            <Link href={`/${locale}/privacy-policy`} className="underline hover:text-white">
+            <Link href={`/${locale}/privacy-policy`} className="underline hover:text-brand-darker">
               {t.privacyPolicy}
             </Link>
           </span>
         </label>
       ) : null}
+      <button
+        type="submit"
+        disabled={done || status === 'loading'}
+        className="w-full border border-ink/20 bg-white py-1.5 text-lg uppercase text-ink transition-colors hover:bg-brand-light disabled:opacity-70"
+      >
+        {status === 'loading' ? t.subscribing : t.subscribe}
+      </button>
       {message ? (
-        <p className={`text-xs ${done ? 'text-white' : 'text-amber-200'}`} role="status">
+        <p className={`text-sm font-bold ${done ? 'text-white' : 'text-brand-darker'}`} role="status">
           {message}
         </p>
       ) : null}

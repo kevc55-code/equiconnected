@@ -18,13 +18,17 @@
   "fr": {
     "hero": {
       "title": "Coaching Individuel",
-      "intro": "Des séances individuelles au sol, avec un cheval comme miroir."
+      "intro": "Des séances individuelles au sol, avec un cheval comme miroir.",
+      "image": {
+        "src": "/images/photo-mountain-trail-012.jpg"
+      }
     },
     "blocks": [
       {
         "type": "split",
         "image": {
-          "caption": "Une séance individuelle au sol"
+          "caption": "Une séance individuelle au sol",
+          "src": "/images/myriam-cheval.jpg"
         },
         "body": "Aucune monte, aucune expérience préalable du cheval requise. Les séances individuelles se déroulent au sol, dans un espace sécurisé, où vous travaillez avec un cheval au fil d'exercices simples. La manière dont le cheval réagit — s'éloigner, rester proche, hésiter, suivre — reflète votre posture, votre assurance et votre façon de communiquer sans même vous en rendre compte.\n\n- Confiance en soi, assurance et gestion du stress\n- Traverser une transition personnelle ou professionnelle spécifique\n- Comprendre les schémas récurrents dans votre manière de vous relier aux autres\n- Un espace privé, sans jugement, pour ralentir et vous reconnecter à vous-même\n\nLes séances sont adaptées à ce qui vous amène, et rythmées selon ce qui convient à vous et au cheval."
       }

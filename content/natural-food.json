@@ -53,7 +53,10 @@
   "fr": {
     "hero": {
       "title": "Alimentation Naturelle",
-      "intro": "Nourrir en respectant le rythme digestif naturel du cheval."
+      "intro": "Nourrir en respectant le rythme digestif naturel du cheval.",
+      "image": {
+        "src": "/images/box-quatre-chevaux.jpg"
+      }
     },
     "blocks": [
       {
@@ -71,7 +74,8 @@
       {
         "type": "image",
         "image": {
-          "caption": "Des chevaux qui broutent ensemble à l'ombre"
+          "caption": "Des chevaux qui broutent ensemble à l'ombre",
+          "src": "/images/chevaux-foret.jpg"
         }
       },
       {

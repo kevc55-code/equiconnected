@@ -3,27 +3,32 @@ import localFont from 'next/font/local'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import ComingSoon from '@/components/ComingSoon'
+import BackToTop from '@/components/BackToTop'
 import { isComingSoon, isPreview } from '@/lib/launch'
-import { getSettings } from '@/lib/content'
+import { DEFAULT_EMAIL, getSettings } from '@/lib/content'
 import { locales, type Locale } from '@/lib/i18n'
 import { SITE_NAME, SITE_URL, siteDescription, tagline } from '@/lib/metadata'
 import '../globals.css'
 
-// Fonts are stored in the repo (src/fonts, latin subset, variable weights)
-// so the build never depends on a Google Fonts download.
-const dmSans = localFont({
-  src: '../../fonts/dm-sans-variable.woff2',
-  variable: '--font-dm-sans',
-  weight: '400 700',
+// Fonts are stored in the repo (src/fonts, latin subset) so the build never
+// depends on a Google Fonts download. Roboto for text, Poppins for headings,
+// as on the original Horse naturally site.
+const roboto = localFont({
+  src: [
+    { path: '../../fonts/roboto-variable.woff2', weight: '100 900', style: 'normal' },
+    { path: '../../fonts/roboto-italic-variable.woff2', weight: '100 900', style: 'italic' },
+  ],
+  variable: '--font-roboto',
   display: 'swap',
 })
 
-const garamond = localFont({
+const poppins = localFont({
   src: [
-    { path: '../../fonts/cormorant-garamond-variable.woff2', weight: '400 600', style: 'normal' },
-    { path: '../../fonts/cormorant-garamond-italic-variable.woff2', weight: '400 600', style: 'italic' },
+    { path: '../../fonts/poppins-400.woff2', weight: '400', style: 'normal' },
+    { path: '../../fonts/poppins-500.woff2', weight: '500', style: 'normal' },
+    { path: '../../fonts/poppins-600.woff2', weight: '600', style: 'normal' },
   ],
-  variable: '--font-garamond',
+  variable: '--font-poppins',
   display: 'swap',
 })
 
@@ -54,14 +59,14 @@ export default function LocaleLayout({
   params: { locale: Locale }
 }) {
   const settings = getSettings()
-  const bodyClass = `${dmSans.variable} ${garamond.variable} font-sans antialiased bg-white text-ink`
+  const bodyClass = `${roboto.variable} ${poppins.variable} font-sans antialiased bg-white text-ink`
 
   // Pre-launch: every public page shows the coming-soon page in its language.
   if (isComingSoon()) {
     return (
       <html lang={params.locale}>
         <body className={bodyClass}>
-          <ComingSoon locale={params.locale} />
+          <ComingSoon locale={params.locale} logoSrc={settings.logo || undefined} email={settings.email || DEFAULT_EMAIL} />
         </body>
       </html>
     )
@@ -70,9 +75,15 @@ export default function LocaleLayout({
   return (
     <html lang={params.locale}>
       <body className={bodyClass}>
-        <Header locale={params.locale} logoSrc={settings.logo || undefined} />
+        <Header locale={params.locale} logoSrc={settings.logo || undefined} facebookUrl={settings.facebook || undefined} />
         <main>{children}</main>
-        <Footer locale={params.locale} />
+        <Footer
+          locale={params.locale}
+          logoSrc={settings.logo || undefined}
+          facebookUrl={settings.facebook || undefined}
+          email={settings.email || DEFAULT_EMAIL}
+        />
+        <BackToTop />
       </body>
     </html>
   )

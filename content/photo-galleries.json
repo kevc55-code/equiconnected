@@ -14,6 +14,15 @@
           },
           {
             "title": "Mountain Trail — 25 obstacles"
+          },
+          {
+            "title": "Educating the young horse"
+          },
+          {
+            "title": "Horses and their people"
+          },
+          {
+            "title": "The farm and nature"
           }
         ]
       }
@@ -21,7 +30,10 @@
   },
   "fr": {
     "hero": {
-      "title": "Galeries Photo"
+      "title": "Galeries Photo",
+      "image": {
+        "src": "/images/photo-mountain-trail-004.jpg"
+      }
     },
     "blocks": [
       {
@@ -42,6 +54,72 @@
               },
               {
                 "src": "/images/galerie-paddock-paradise-1.jpg"
+              },
+              {
+                "src": "/images/image-pension-chevaux.jpg"
+              },
+              {
+                "src": "/images/image-enclos-chevaux-dos.jpg"
+              },
+              {
+                "src": "/images/cheval-traverse-riviere-2.jpg"
+              },
+              {
+                "src": "/images/cheval-boit-riviere.jpg"
+              },
+              {
+                "src": "/images/chevaux-piste.jpg"
+              },
+              {
+                "src": "/images/chevaux-chemin-rutle.jpg"
+              },
+              {
+                "src": "/images/chevaux-foret.jpg"
+              },
+              {
+                "src": "/images/cheval-blanc-brun-couche-sable.jpg"
+              },
+              {
+                "src": "/images/cheval-blanc-mange.jpg"
+              },
+              {
+                "src": "/images/cheval-noir-enclos.jpg"
+              },
+              {
+                "src": "/images/poneys.jpg"
+              },
+              {
+                "src": "/images/box-quatre-chevaux.jpg"
+              },
+              {
+                "src": "/images/image-chevaux-foin.jpg"
+              },
+              {
+                "src": "/images/image-foret-cheval-droite.jpg"
+              },
+              {
+                "src": "/images/terrain-entrainement-chevaux.jpg"
+              },
+              {
+                "src": "/images/palissade-terrain-entrainement.jpg"
+              },
+              {
+                "src": "/images/aire-douche-cheval.jpg"
+              },
+              {
+                "src": "/images/armoires-individuelles.jpg"
+              },
+              {
+                "src": "/images/toilettes-seches.jpg"
+              },
+              {
+                "src": "/images/table-chaise-nature-detente.jpg"
+              },
+              {
+                "src": "/images/club-house.jpg"
+              },
+              {
+                "src": "/images/remorque-chevaux.jpg"
               }
             ]
           },
@@ -59,6 +137,162 @@
               },
               {
                 "src": "/images/galerie-mountain-trail-1.jpg"
+              },
+              {
+                "src": "/images/bandeau-mountain-trail.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-002.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-003.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-004.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-008.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-009.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-010.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-012.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-013.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-014.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-015.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-016.jpg"
+              },
+              {
+                "src": "/images/photo-mountain-trail-017-4.jpg"
+              },
+              {
+                "src": "/images/mountain-trail-cheval.jpg"
+              },
+              {
+                "src": "/images/mountain-trail-riviere.jpg"
+              },
+              {
+                "src": "/images/bandeau-bas-mountain-trail.jpg"
+              }
+            ]
+          },
+          {
+            "title": "Éducation du jeune cheval",
+            "photos": [
+              {
+                "src": "/images/education-jeune-cheval-3.jpg"
+              },
+              {
+                "src": "/images/education-jeune-cheval-4.jpg"
+              },
+              {
+                "src": "/images/education-jeune-cheval-5.jpg"
+              },
+              {
+                "src": "/images/education-jeune-cheval-7.jpg"
+              },
+              {
+                "src": "/images/education-jeune-cheval-8.jpg"
+              },
+              {
+                "src": "/images/femme-cheval-noir.jpg"
+              },
+              {
+                "src": "/images/naiade-du-bonheur.jpg"
+              },
+              {
+                "src": "/images/rousseline-belle-jument-ps-12-ans.jpg"
+              }
+            ]
+          },
+          {
+            "title": "Les chevaux et leurs humains",
+            "photos": [
+              {
+                "src": "/images/myriam-cheval.jpg"
+              },
+              {
+                "src": "/images/photo-myriam.jpg"
+              },
+              {
+                "src": "/images/julie-cheval.jpg"
+              },
+              {
+                "src": "/images/loane-cheval.jpg"
+              },
+              {
+                "src": "/images/simba-cheval.jpg"
+              },
+              {
+                "src": "/images/stacy-cheval.jpg"
+              }
+            ]
+          },
+          {
+            "title": "La ferme et la nature",
+            "photos": [
+              {
+                "src": "/images/moutons.jpg"
+              },
+              {
+                "src": "/images/photo-kevin.jpg"
+              },
+              {
+                "src": "/images/photo-xavier.jpg"
+              },
+              {
+                "src": "/images/champs-foin.jpg"
+              },
+              {
+                "src": "/images/recolte-foin.jpg"
+              },
+              {
+                "src": "/images/champ-mais.jpg"
+              },
+              {
+                "src": "/images/bois.jpg"
+              },
+              {
+                "src": "/images/image-elevage-productions.jpg"
+              },
+              {
+                "src": "/images/jardin-permaculture.jpg"
+              },
+              {
+                "src": "/images/femme-serre-plantes.jpg"
+              },
+              {
+                "src": "/images/plantations.jpg"
+              },
+              {
+                "src": "/images/jeunes-arbres.jpg"
+              },
+              {
+                "src": "/images/chataigner.jpg"
+              },
+              {
+                "src": "/images/herisson.jpg"
+              },
+              {
+                "src": "/images/nid-oeuf.jpg"
+              },
+              {
+                "src": "/images/papillon.jpg"
+              },
+              {
+                "src": "/images/image-permaculture-objectifs-projets.jpg"
               }
             ]
           }
@@ -80,6 +314,15 @@
           },
           {
             "title": "Mountain Trail — 25 Hindernisse"
+          },
+          {
+            "title": "Ausbildung des jungen Pferdes"
+          },
+          {
+            "title": "Pferde und ihre Menschen"
+          },
+          {
+            "title": "Der Hof und die Natur"
           }
         ]
       }

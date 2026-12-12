@@ -14,7 +14,10 @@
   },
   "fr": {
     "hero": {
-      "title": "Coaching Équin"
+      "title": "Coaching Équin",
+      "image": {
+        "src": "/images/photo-mountain-trail-013.jpg"
+      }
     },
     "blocks": [
       {

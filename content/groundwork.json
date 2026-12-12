@@ -18,13 +18,17 @@
   "fr": {
     "hero": {
       "title": "Travail au Sol",
-      "intro": "Avant la selle, tout se joue au sol."
+      "intro": "Avant la selle, tout se joue au sol.",
+      "image": {
+        "src": "/images/education-jeune-cheval-5.jpg"
+      }
     },
     "blocks": [
       {
         "type": "split",
         "image": {
-          "caption": "Lire le langage corporel du cheval, au sol"
+          "caption": "Lire le langage corporel du cheval, au sol",
+          "src": "/images/education-jeune-cheval-3.jpg"
         },
         "body": "Le travail au sol est le lieu où se construit la relation avant même de monter en selle. En travaillant en longe ou en liberté, nous nous concentrons sur la lecture des micro-signaux du cheval — oreilles, respiration, tensions dans l'encolure et le dos — et sur l'ajustement de notre propre énergie en conséquence.\n\n- Une communication claire et cohérente par pression et relâchement.\n- Un leadership construit par la confiance et la constance, jamais par la force.\n- Un travail pratique sur l'embarquement, la conduite en main et la manipulation quotidienne.\n- Une base calme qui se prolonge directement dans le travail monté.\n\nLes séances sont adaptées à chaque couple cheval-humain, que l'objectif soit de résoudre un problème spécifique ou simplement d'approfondir une relation déjà bonne."
       }

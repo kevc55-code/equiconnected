@@ -11,33 +11,27 @@
         "members": [
           {
             "name": "Myriam Hertzog",
-            "role": "Co-President",
-            "image": {}
+            "role": "Co-President"
           },
           {
             "name": "Erika Ver Berne",
-            "role": "Co-President",
-            "image": {}
+            "role": "Co-President"
           },
           {
             "name": "Virginie Tièche",
-            "role": "Secretary",
-            "image": {}
+            "role": "Secretary"
           },
           {
             "name": "Xavier Wittig",
-            "role": "Treasurer",
-            "image": {}
+            "role": "Treasurer"
           },
           {
             "name": "Agnès Gamp",
-            "role": "Assessor",
-            "image": {}
+            "role": "Assessor"
           },
           {
             "name": "Laure Flota",
-            "role": "Social Media",
-            "image": {}
+            "role": "Social Media"
           }
         ]
       }
@@ -46,7 +40,10 @@
   "fr": {
     "hero": {
       "title": "L'Équipe",
-      "intro": "Les personnes derrière EquiConnected."
+      "intro": "Les personnes derrière EquiConnected.",
+      "image": {
+        "src": "/images/photo-mountain-trail-009.jpg"
+      }
     },
     "blocks": [
       {

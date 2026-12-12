@@ -24,14 +24,18 @@
   "fr": {
     "hero": {
       "title": "Créez votre Paddock Paradise",
-      "intro": "Transformer une propriété en système de pistes commence par observer votre terrain, vos chevaux, et la manière dont les deux peuvent évoluer ensemble."
+      "intro": "Transformer une propriété en système de pistes commence par observer votre terrain, vos chevaux, et la manière dont les deux peuvent évoluer ensemble.",
+      "image": {
+        "src": "/images/cheval-boit-riviere.jpg"
+      }
     },
     "blocks": [
       {
         "type": "split",
         "heading": "Par où commencer",
         "image": {
-          "caption": "Esquisse du tracé de la piste sur site"
+          "caption": "Esquisse du tracé de la piste sur site",
+          "src": "/images/chevaux-piste.jpg"
         },
         "body": "Chaque propriété est différente, c'est pourquoi chaque piste est conçue autour de l'existant : clôtures déjà en place, ombre naturelle, pentes et points d'eau. L'objectif est de transformer tout l'espace en un **parcours** plutôt qu'en un simple champ ouvert.\n\n- Cartographiez le périmètre et identifiez les obstacles naturels avec lesquels composer.\n- Espacez largement les postes de foin, d'eau et d'abri pour encourager un mouvement constant.\n- Variez la nature du sol — sable, gravier, terre battue — pour conditionner des sabots sains.\n- Ajoutez des zones de repos et de roulade le long de la piste pour le repos et le contact social."
       },

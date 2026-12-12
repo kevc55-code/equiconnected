@@ -18,7 +18,10 @@
   "fr": {
     "hero": {
       "title": "Ateliers Collectifs",
-      "intro": "Apprendre aux côtés d'autres binômes cheval-humain, à un rythme partagé."
+      "intro": "Apprendre aux côtés d'autres binômes cheval-humain, à un rythme partagé.",
+      "image": {
+        "src": "/images/photo-mountain-trail-016.jpg"
+      }
     },
     "blocks": [
       {

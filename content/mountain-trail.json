@@ -27,7 +27,10 @@
   "fr": {
     "hero": {
       "title": "Mountain Trail",
-      "intro": "Complicité et calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels."
+      "intro": "Complicité et calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels.",
+      "image": {
+        "src": "/images/bandeau-mountain-trail.jpg"
+      }
     },
     "blocks": [
       {

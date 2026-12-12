@@ -35,7 +35,10 @@
   "fr": {
     "hero": {
       "title": "Constellations / Coaching Systémique",
-      "intro": "Quand les mots ne suffisent plus, les chevaux révèlent ce qui se cache en dessous."
+      "intro": "Quand les mots ne suffisent plus, les chevaux révèlent ce qui se cache en dessous.",
+      "image": {
+        "src": "/images/champs-foin.jpg"
+      }
     },
     "blocks": [
       {

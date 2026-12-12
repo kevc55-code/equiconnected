@@ -16,7 +16,10 @@
   "fr": {
     "hero": {
       "title": "Accès et Contact",
-      "intro": "Nous proposons un accompagnement à la fois sur site et chez vous dans un rayon de 30 km."
+      "intro": "Nous proposons un accompagnement à la fois sur site et chez vous dans un rayon de 30 km.",
+      "image": {
+        "src": "/images/recolte-foin.jpg"
+      }
     },
     "blocks": [
       {

@@ -13,7 +13,10 @@
   },
   "fr": {
     "hero": {
-      "title": "Ateliers de Développement Personnel"
+      "title": "Ateliers de Développement Personnel",
+      "image": {
+        "src": "/images/photo-mountain-trail-014.jpg"
+      }
     },
     "blocks": [
       {

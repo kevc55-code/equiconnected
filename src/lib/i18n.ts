@@ -10,6 +10,12 @@ export const localeNames: Record<Locale, string> = {
   de: 'DE',
 }
 
+export const languageNames: Record<Locale, string> = {
+  fr: 'Français',
+  en: 'English',
+  de: 'Deutsch',
+}
+
 export function localizePath(locale: Locale, path: string): string {
   return `/${locale}${path === '/' ? '' : path}`
 }

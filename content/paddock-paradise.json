@@ -27,7 +27,10 @@
   "fr": {
     "hero": {
       "title": "Paddock Paradise",
-      "intro": "Un système naturel de gestion des chevaux basé sur des pistes, conçu pour reproduire la vie et les déplacements du cheval à l'état sauvage."
+      "intro": "Un système naturel de gestion des chevaux basé sur des pistes, conçu pour reproduire la vie et les déplacements du cheval à l'état sauvage.",
+      "image": {
+        "src": "/images/cheval-traverse-riviere-2.jpg"
+      }
     },
     "blocks": [
       {

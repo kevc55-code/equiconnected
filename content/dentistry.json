@@ -28,7 +28,10 @@
   "fr": {
     "hero": {
       "title": "Dentisterie",
-      "intro": "Les techniciens dentaires équins : de véritables professionnels à l'écoute."
+      "intro": "Les techniciens dentaires équins : de véritables professionnels à l'écoute.",
+      "image": {
+        "src": "/images/cheval-noir-enclos.jpg"
+      }
     },
     "blocks": [
       {

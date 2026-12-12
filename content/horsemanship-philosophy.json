@@ -21,14 +21,18 @@
   },
   "fr": {
     "hero": {
-      "title": "Horsemanship EquiConnected — l'écoute avant tout"
+      "title": "Horsemanship EquiConnected — l'écoute avant tout",
+      "image": {
+        "src": "/images/education-jeune-cheval-4.jpg"
+      }
     },
     "blocks": [
       {
         "type": "split",
         "imageSide": "right",
         "image": {
-          "caption": "Séance de travail au sol"
+          "caption": "Séance de travail au sol",
+          "src": "/images/education-jeune-cheval-7.jpg"
         },
         "body": "La relation Horsemanship EquiConnected est une connexion profonde et sincère entre le cheval et l'humain, fondée sur la conscience, la confiance, la présence et une compréhension authentique. **La connexion avant la formation !**\n\nC'est **l'art d'écouter le langage silencieux du cheval,** de respecter sa nature, et de créer une **relation fondée sur la confiance mutuelle** où chacun se sent en sécurité.\n\nLa relation Horsemanship EquiConnected ne porte pas sur le contrôle ou l'obéissance, mais sur la conscience, la communication en douceur, la clarté et l'intention. Elle implique des échanges éthiques avec le cheval qui nous invitent à ralentir, à nous connecter à nous-mêmes et à rencontrer le cheval de manière authentique. En retour, le cheval reflète nos émotions, nous enseigne la patience et nous guide vers une manière d'interagir plus ancrée et plus bienveillante.\n\nEt c'est là que naît la joie de bien se comprendre."
       },

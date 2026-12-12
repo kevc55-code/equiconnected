@@ -32,7 +32,10 @@
   },
   "fr": {
     "hero": {
-      "title": "Une approche expérientielle puissante pour bâtir des équipes plus fortes et plus connectées."
+      "title": "Une approche expérientielle puissante pour bâtir des équipes plus fortes et plus connectées.",
+      "image": {
+        "src": "/images/photo-mountain-trail-015.jpg"
+      }
     },
     "blocks": [
       {

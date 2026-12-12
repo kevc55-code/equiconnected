@@ -9,11 +9,11 @@ export default function SmartImage({ image, className = '' }: { image: Img; clas
   }
   return (
     <figure className={className}>
-      <div style={{ aspectRatio: ratio }} className="w-full rounded-lg overflow-hidden">
+      <div style={{ aspectRatio: ratio }} className="w-full overflow-hidden">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={image.src} alt={image.caption || ''} className="w-full h-full object-cover" />
       </div>
-      {image.caption ? <figcaption className="mt-2 text-sm text-ink/60">{image.caption}</figcaption> : null}
+      {image.caption ? <figcaption className="mt-2 text-sm italic">{image.caption}</figcaption> : null}
     </figure>
   )
 }

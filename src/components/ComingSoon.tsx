@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Logo from './Logo'
-import { locales, type Locale } from '@/lib/i18n'
+import Flag from './Flag'
+import { languageNames, locales, type Locale } from '@/lib/i18n'
 
 const text: Record<Locale, { heading: string; body: string; contact: string }> = {
   fr: {
@@ -20,17 +21,27 @@ const text: Record<Locale, { heading: string; body: string; contact: string }> =
   },
 }
 
-export default function ComingSoon({ locale }: { locale: Locale }) {
+export default function ComingSoon({ locale, logoSrc, email }: { locale: Locale; logoSrc?: string; email: string }) {
   const t = text[locale]
   return (
-    <main className="min-h-screen bg-gradient-to-br from-brand-darker to-brand-dark text-white flex flex-col items-center justify-center px-4 py-16 text-center">
-      <Logo className="h-20 w-20" />
-      <p className="mt-4 font-serif text-2xl font-semibold tracking-wide">EquiConnected</p>
-      <h1 className="mt-10 font-serif italic text-4xl md:text-5xl font-semibold">{t.heading}</h1>
-      <p className="mt-6 max-w-xl text-white/80 leading-relaxed">{t.body}</p>
-      <p className="mt-10 text-sm text-white/70">{t.contact}</p>
-      <a href="mailto:secretaire@equiconnected.org" className="mt-1 underline hover:text-brand-light">
-        secretaire@equiconnected.org
+    <main className="min-h-screen bg-brand text-white flex flex-col items-center justify-center px-4 py-16 text-center">
+      {logoSrc ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={logoSrc} alt="EquiConnected" className="h-32 w-auto bg-white" />
+      ) : (
+        <>
+          <Logo className="h-20 w-20" />
+          <p className="mt-4 font-heading text-2xl font-medium">EquiConnected</p>
+        </>
+      )}
+      <h1 className="mt-10 text-4xl md:text-5xl">{t.heading}</h1>
+      <p className="mt-6 max-w-xl text-lg leading-relaxed">{t.body}</p>
+      <p className="mt-10 text-sm font-bold">{t.contact}</p>
+      <a
+        href={`mailto:${email}`}
+        className="mt-3 inline-block rounded-[20px] bg-brand-darker px-4 py-1.5 font-bold hover:scale-105 transition-transform"
+      >
+        {email}
       </a>
       <nav className="mt-12 flex gap-2" aria-label="Language">
         {locales.map((l) => (
@@ -38,11 +49,12 @@ export default function ComingSoon({ locale }: { locale: Locale }) {
             key={l}
             href={`/${l}`}
             hrefLang={l}
-            className={`px-3 py-1 rounded-full text-xs font-semibold border ${
-              l === locale ? 'bg-white text-brand-darker border-white' : 'border-white/40 text-white/70 hover:text-white'
+            className={`flex items-center gap-1.5 px-3 py-1 rounded-[20px] text-sm font-semibold ${
+              l === locale ? 'bg-white text-ink' : 'text-white hover:bg-white/15'
             }`}
           >
-            {l.toUpperCase()}
+            <Flag locale={l} />
+            {languageNames[l]}
           </Link>
         ))}
       </nav>

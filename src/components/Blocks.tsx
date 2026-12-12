@@ -9,14 +9,44 @@ import { getDictionary } from '@/lib/dictionary'
 import type { Block } from '@/lib/content'
 import type { Locale } from '@/lib/i18n'
 
-function BlockView({ block, locale }: { block: Block; locale: Locale }) {
+// Each block sits in its own full-width band, as on the original Horse
+// naturally pages: white and pale sage alternate, and "cards" and
+// "highlight" blocks get the green band with white headings.
+export type Tone = 'white' | 'pale' | 'green' | 'olive'
+
+export const toneClass: Record<Tone, string> = {
+  white: 'bg-white',
+  pale: 'bg-brand-light',
+  green: 'bg-brand on-dark',
+  olive: 'bg-brand-dark on-dark',
+}
+
+// Cards stand out from the band they sit on.
+export function cardClass(tone: Tone) {
+  return tone === 'pale' ? 'bg-white' : 'bg-brand-light'
+}
+
+function SectionHeading({ children, tone, className = '' }: { children: React.ReactNode; tone: Tone; className?: string }) {
+  const onDark = tone === 'green' || tone === 'olive'
+  return (
+    <h2
+      className={`text-[28px] md:text-[36px] leading-tight pb-2.5 mb-4 ${
+        onDark ? 'text-white font-semibold' : 'text-ink'
+      } ${className}`}
+    >
+      {children}
+    </h2>
+  )
+}
+
+function BlockView({ block, locale, tone }: { block: Block; locale: Locale; tone: Tone }) {
   const t = getDictionary(locale)
 
   switch (block.type) {
     case 'text':
       return (
         <div className="prose-body">
-          {block.heading ? <h2 className="font-serif text-2xl font-semibold mb-3">{block.heading}</h2> : null}
+          {block.heading ? <SectionHeading tone={tone}>{block.heading}</SectionHeading> : null}
           <Markdown body={block.body} />
         </div>
       )
@@ -24,7 +54,7 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
       const image = <SmartImage image={block.image} />
       const text = (
         <div className="prose-body">
-          {block.heading ? <h2 className="font-serif text-2xl font-semibold mb-3">{block.heading}</h2> : null}
+          {block.heading ? <SectionHeading tone={tone}>{block.heading}</SectionHeading> : null}
           <Markdown body={block.body} />
         </div>
       )
@@ -50,50 +80,51 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
       return (
         <div className="grid sm:grid-cols-2 gap-6">
           {block.items.map((q) => (
-            <QuoteCard key={q.eyebrow} eyebrow={q.eyebrow} lines={q.lines} />
+            <QuoteCard key={q.eyebrow} eyebrow={q.eyebrow} lines={q.lines} className={cardClass(tone)} />
           ))}
         </div>
       )
     case 'blockquote':
       return (
-        <blockquote className="border-l-4 border-brand pl-5 italic text-ink-soft font-serif text-lg leading-relaxed">
+        <blockquote className="border-l-4 border-brand pl-6 italic text-xl leading-relaxed">
           &ldquo;{block.text}&rdquo;
-          {block.author ? (
-            <footer className="mt-2 text-sm not-italic font-sans text-ink/50">— {block.author}</footer>
-          ) : null}
+          {block.author ? <footer className="mt-2 text-sm not-italic font-bold">— {block.author}</footer> : null}
         </blockquote>
       )
     case 'cards':
       return (
         <div>
-          {block.heading ? (
-            <h2 className="font-serif text-3xl font-semibold mb-8 text-center">{block.heading}</h2>
-          ) : null}
-          <div className="grid sm:grid-cols-2 gap-6">
+          {block.heading ? <SectionHeading tone={tone} className="mb-8">{block.heading}</SectionHeading> : null}
+          <div className="grid sm:grid-cols-2 gap-[5.5%] gap-y-10 sm:px-[2.5%]">
             {block.items.map((card) => {
               const inner = (
                 <>
-                  <h3 className="font-serif text-xl font-semibold text-brand-darker mb-2">{card.title}</h3>
-                  <div className="text-sm text-ink/70 leading-relaxed [&_p]:mb-2">
-                    <Markdown body={card.body} />
-                  </div>
-                  {card.href ? (
-                    <span className="inline-block mt-4 text-sm font-semibold text-brand-dark">
-                      {t.readMore} &rarr;
-                    </span>
+                  {card.image?.src ? (
+                    <div className="aspect-[4/3] overflow-hidden">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={card.image.src} alt={card.image.caption || ''} className="w-full h-full object-cover" />
+                    </div>
                   ) : null}
+                  <div className="on-light px-[25px] pt-6 pb-7 text-ink">
+                    <h3 className="text-2xl leading-tight pb-2.5 mb-2">{card.title}</h3>
+                    <div className="prose-body">
+                      <Markdown body={card.body} />
+                    </div>
+                    {card.href ? (
+                      <span className="inline-block mt-1 font-bold text-brand-darker underline underline-offset-2 group-hover:text-brand">
+                        {t.readMore}…
+                      </span>
+                    ) : null}
+                  </div>
                 </>
               )
+              const box = `group block overflow-hidden rounded-[10px] shadow-card ${cardClass(tone)}`
               return card.href ? (
-                <Link
-                  key={card.title}
-                  href={`/${locale}${card.href}`}
-                  className="block rounded-lg border border-ink/10 p-6 hover:border-brand hover:shadow-md transition-all"
-                >
+                <Link key={card.title} href={`/${locale}${card.href}`} className={`${box} transition-transform hover:-translate-y-1`}>
                   {inner}
                 </Link>
               ) : (
-                <div key={card.title} className="rounded-lg border border-ink/10 p-6">
+                <div key={card.title} className={box}>
                   {inner}
                 </div>
               )
@@ -104,31 +135,31 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
     case 'video':
       return <VideoEmbed label={block.label} url={block.url} locale={locale} />
     case 'team':
-      return <Team members={block.members} locale={locale} />
+      return <Team members={block.members} locale={locale} cardBg={cardClass(tone)} />
     case 'events':
       return (
         <div>
-          <div className="space-y-4">
+          <div className="space-y-5">
             {block.items.map((e) => (
               <div
                 key={e.title + e.day}
-                className="grid grid-cols-[64px_1fr_auto] gap-5 items-center rounded-lg border border-ink/10 p-5"
+                className={`grid grid-cols-[64px_1fr] sm:grid-cols-[72px_1fr_auto] gap-5 items-center rounded-[10px] p-5 shadow-card ${cardClass(tone)}`}
               >
                 <div className="bg-brand-darker rounded-md text-center py-3">
-                  <div className="font-serif text-2xl font-semibold text-white leading-none">{e.day}</div>
-                  <div className="text-[10px] uppercase tracking-wide text-white/60 mt-1">{e.month}</div>
+                  <div className="font-heading text-2xl font-medium text-white leading-none">{e.day}</div>
+                  <div className="text-[10px] uppercase tracking-wide text-white/70 mt-1">{e.month}</div>
                 </div>
                 <div>
-                  <h3 className="font-serif text-lg font-semibold">{e.title}</h3>
-                  <p className="text-sm text-ink/60">{e.detail}</p>
+                  <h3 className="text-lg">{e.title}</h3>
+                  <p className="text-sm">{e.detail}</p>
                 </div>
-                <span className="text-xs font-semibold uppercase tracking-wide bg-brand-light text-brand-darker px-3 py-1 rounded-full">
+                <span className="col-span-2 sm:col-span-1 justify-self-start sm:justify-self-auto text-xs font-bold uppercase tracking-wide bg-brand text-white px-3 py-1 rounded-[20px]">
                   {e.status}
                 </span>
               </div>
             ))}
           </div>
-          {block.note ? <p className="text-sm text-ink/50 mt-8">{block.note}</p> : null}
+          {block.note ? <p className="text-sm mt-8">{block.note}</p> : null}
         </div>
       )
     case 'galleries':
@@ -137,12 +168,13 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
           items={block.items.map((g) => ({ title: g.title, photos: (g.photos ?? []).filter((p) => p?.src) }))}
           viewLabel={block.viewLabel}
           locale={locale}
+          cardBg={cardClass(tone)}
         />
       )
     case 'highlight':
       return (
-        <div className="prose-body bg-brand-pale rounded-lg p-8">
-          {block.heading ? <h2 className="font-serif text-2xl font-semibold mb-3">{block.heading}</h2> : null}
+        <div className="prose-body">
+          {block.heading ? <SectionHeading tone={tone}>{block.heading}</SectionHeading> : null}
           <Markdown body={block.body} />
         </div>
       )
@@ -151,12 +183,38 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
   }
 }
 
-export default function Blocks({ blocks, locale }: { blocks: Block[]; locale: Locale }) {
+export function toneFor(block: Block, plainIndex: number): Tone {
+  if (block.type === 'cards' || block.type === 'highlight') return 'green'
+  return plainIndex % 2 === 0 ? 'white' : 'pale'
+}
+
+export default function Blocks({
+  blocks,
+  locale,
+  width = 'max-w-site',
+}: {
+  blocks: Block[]
+  locale: Locale
+  width?: string
+}) {
+  let plain = 0
   return (
-    <div className="space-y-10">
-      {blocks.map((block, i) => (
-        <BlockView key={i} block={block} locale={locale} />
-      ))}
-    </div>
+    <>
+      {blocks.map((block, i) => {
+        const tone = toneFor(block, plain)
+        if (tone !== 'green') plain++
+        return (
+          <section key={i} className={toneClass[tone]}>
+            <div className="max-w-site mx-auto px-6 py-[50px]">
+              <div className={width}>
+                <BlockView block={block} locale={locale} tone={tone} />
+              </div>
+            </div>
+          </section>
+        )
+      })}
+    </>
   )
 }
+
+export { BlockView }

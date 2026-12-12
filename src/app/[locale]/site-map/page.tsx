@@ -19,17 +19,17 @@ export default function SiteMapPage({ params }: { params: { locale: Locale } }) 
   return (
     <div>
       <PageHero title={titles[params.locale]} />
-      <div className="max-w-3xl mx-auto px-4 py-12 grid sm:grid-cols-2 gap-8">
+      <div className="max-w-site mx-auto px-6 py-[50px] grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {all.map((item) => (
           <div key={item.label}>
-            <Link href={item.href} className="font-serif font-semibold text-brand-darker hover:underline">
+            <Link href={item.href} className="font-heading text-xl font-medium hover:text-brand">
               {item.label}
             </Link>
             {item.children ? (
               <ul className="mt-2 space-y-1">
                 {item.children.map((c) => (
                   <li key={c.href}>
-                    <Link href={c.href} className="text-sm text-ink/60 hover:text-brand-dark">
+                    <Link href={c.href} className="font-bold text-brand-darker underline underline-offset-2 hover:text-brand">
                       {c.label}
                     </Link>
                   </li>

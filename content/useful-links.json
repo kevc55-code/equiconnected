@@ -28,7 +28,10 @@
   "fr": {
     "hero": {
       "title": "Liens Utiles",
-      "intro": "Organisations et ressources référencées dans notre travail."
+      "intro": "Organisations et ressources référencées dans notre travail.",
+      "image": {
+        "src": "/images/herisson.jpg"
+      }
     },
     "blocks": [
       {

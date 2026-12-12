@@ -10,7 +10,7 @@ export type Block =
   | { type: 'image'; image: Img }
   | { type: 'quotes'; items: { eyebrow: string; lines: string[] }[] }
   | { type: 'blockquote'; text: string; author?: string }
-  | { type: 'cards'; heading?: string; items: { title: string; body: string; href?: string }[] }
+  | { type: 'cards'; heading?: string; items: { title: string; body: string; href?: string; image?: Img }[] }
   | { type: 'video'; label: string; url?: string }
   | { type: 'team'; members: { name: string; role: string; image?: Img; bio?: string }[] }
   | {
@@ -25,11 +25,22 @@ export type PageContent = {
   hero: { title: string; intro?: string; image?: Img }
   banner?: string
   quickLinks?: { label: string; href: string }[]
+  // Home page only: the full-width photo band above the footer.
+  bandImage?: Img
   blocks: Block[]
   photos?: Img[]
 }
 
-export type SiteSettings = { logo?: string; comingSoon?: boolean }
+export type SiteSettings = {
+  logo?: string
+  comingSoon?: boolean
+  // Address of the Facebook page; the Facebook links stay hidden while empty.
+  facebook?: string
+  // Contact address shown in the footer and on the coming-soon page.
+  email?: string
+}
+
+export const DEFAULT_EMAIL = 'secretaire@equiconnected.org'
 
 export function getSettings(): SiteSettings {
   const file = path.join(process.cwd(), 'content', 'settings.json')
@@ -58,6 +69,9 @@ export function getContent(locale: Locale, slug: string): PageContent {
 function inheritImages(target: PageContent, source: PageContent) {
   if (source.hero?.image?.src && !target.hero?.image?.src) {
     target.hero = { ...target.hero, image: { ...(target.hero?.image ?? {}), src: source.hero.image.src } }
+  }
+  if (source.bandImage?.src && !target.bandImage?.src) {
+    target.bandImage = { ...(target.bandImage ?? {}), src: source.bandImage.src }
   }
   const tBlocks: any[] = target.blocks ?? []
   const sBlocks: any[] = source.blocks ?? []
