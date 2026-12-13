@@ -15,19 +15,11 @@ function Avatar({ member, size }: { member: Member; size: 'card' | 'panel' }) {
     // eslint-disable-next-line @next/next/no-img-element
     <img src={member.image.src} alt={member.name} className={`mx-auto ${className} rounded-full object-cover`} />
   ) : (
-    <div className={`mx-auto ${size === 'card' ? 'h-16 w-16' : 'h-24 w-24'} rounded-full bg-white`} />
+    <div className={`mx-auto ${size === 'card' ? 'h-16 w-16' : 'h-24 w-24'} rounded-full bg-brand-light`} />
   )
 }
 
-export default function Team({
-  members,
-  locale,
-  cardBg = "bg-brand-light",
-}: {
-  members: Member[]
-  locale: Locale
-  cardBg?: string
-}) {
+export default function Team({ members, locale }: { members: Member[]; locale: Locale }) {
   const t = getDictionary(locale)
   const [open, setOpen] = useState<Member | null>(null)
   const opener = useRef<HTMLButtonElement | null>(null)
@@ -39,17 +31,17 @@ export default function Team({
 
   return (
     <>
-      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
         {members.map((member) => {
           const card = (
             <>
               <div className="mb-3">
                 <Avatar member={member} size="card" />
               </div>
-              <h3 className="text-xl">{member.name}</h3>
-              <p className="text-sm font-bold text-brand-dark mt-1">{member.role}</p>
+              <h3 className="font-serif font-semibold">{member.name}</h3>
+              <p className="text-xs uppercase tracking-wide text-brand-dark mt-1">{member.role}</p>
               {member.bio ? (
-                <span className="inline-block mt-3 text-sm font-bold text-brand-darker underline underline-offset-2">{t.readBio}</span>
+                <span className="inline-block mt-3 text-xs font-semibold text-brand-dark">{t.readBio} &rarr;</span>
               ) : null}
             </>
           )
@@ -61,12 +53,12 @@ export default function Team({
                 opener.current = e.currentTarget
                 setOpen(member)
               }}
-              className={`rounded-[10px] shadow-card p-[25px] text-center transition-transform hover:-translate-y-1 ${cardBg}`}
+              className="rounded-lg border border-ink/10 p-6 text-center hover:border-brand hover:shadow-md transition-all"
             >
               {card}
             </button>
           ) : (
-            <div key={member.name} className={`rounded-[10px] shadow-card p-[25px] text-center ${cardBg}`}>
+            <div key={member.name} className="rounded-lg border border-ink/10 p-6 text-center">
               {card}
             </div>
           )
@@ -106,7 +98,7 @@ function BioPanel({ member, onClose, locale }: { member: Member; onClose: () => 
         if (e.target === e.currentTarget) onClose()
       }}
     >
-      <div className="relative bg-white rounded-[10px] shadow-xl w-full max-w-xl max-h-[90vh] overflow-y-auto p-8">
+      <div className="relative bg-white rounded-lg shadow-xl w-full max-w-xl max-h-[90vh] overflow-y-auto p-8">
         <button
           ref={closeButton}
           type="button"
@@ -120,8 +112,8 @@ function BioPanel({ member, onClose, locale }: { member: Member; onClose: () => 
           <div className="mb-4">
             <Avatar member={member} size="panel" />
           </div>
-          <h2 className="text-2xl">{member.name}</h2>
-          <p className="text-sm font-bold text-brand-dark mt-1">{member.role}</p>
+          <h2 className="font-serif text-2xl font-semibold">{member.name}</h2>
+          <p className="text-xs uppercase tracking-wide text-brand-dark mt-1">{member.role}</p>
         </div>
         <div className="prose-body">
           <Markdown body={member.bio ?? ''} />

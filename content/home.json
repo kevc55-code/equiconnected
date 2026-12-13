@@ -3,7 +3,7 @@
   "en": {
     "hero": {
       "title": "EquiConnected",
-      "intro": "Horses, Much Better Than Words"
+      "image": {}
     },
     "banner": "Listening to the horse above all",
     "quickLinks": [
@@ -74,9 +74,8 @@
   "fr": {
     "hero": {
       "title": "EquiConnected",
-      "intro": "Les chevaux, bien mieux que les mots",
       "image": {
-        "src": "/images/image-enclos-chevaux-dos.jpg"
+        "src": "/images/home-hero-chevaux.jpg"
       }
     },
     "banner": "L'écoute du cheval avant tout",
@@ -128,46 +127,30 @@
           {
             "title": "Coaching équin",
             "href": "/equine-coaching/introduction",
-            "body": "Les chevaux sont de véritables maîtres de la pleine présence, ancrés dans l'ici et maintenant. En tant qu'êtres humains, nous vivons souvent dans notre tête, pris par nos pensées, nos inquiétudes et nos attentes. Travailler aux côtés des chevaux nous aide à sortir du flot de nos pensées et à renouer avec l'essentiel.",
-            "image": {
-              "src": "/images/photo-mountain-trail-013.jpg"
-            }
+            "body": "Les chevaux sont de véritables maîtres de la pleine présence, ancrés dans l'ici et maintenant. En tant qu'êtres humains, nous vivons souvent dans notre tête, pris par nos pensées, nos inquiétudes et nos attentes. Travailler aux côtés des chevaux nous aide à sortir du flot de nos pensées et à renouer avec l'essentiel."
           },
           {
             "title": "Horsemanship",
             "href": "/horsemanship/philosophy",
-            "body": "Une connexion profonde et sincère entre le cheval et l'humain, fondée sur la conscience, la confiance, la présence et une compréhension authentique. La connexion avant la formation — c'est l'art d'écouter le langage silencieux du cheval.",
-            "image": {
-              "src": "/images/education-jeune-cheval-7.jpg"
-            }
+            "body": "Une connexion profonde et sincère entre le cheval et l'humain, fondée sur la conscience, la confiance, la présence et une compréhension authentique. La connexion avant la formation — c'est l'art d'écouter le langage silencieux du cheval."
           },
           {
             "title": "Mountain Trail",
             "href": "/mountain-trail",
-            "body": "Complicité et calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels et construits rencontrés en extérieur, pratiqués à pied, monté, accompagné, en longe, à cru, sans mors.",
-            "image": {
-              "src": "/images/photo-mountain-trail-008.jpg"
-            }
+            "body": "Complicité et calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels et construits rencontrés en extérieur, pratiqués à pied, monté, accompagné, en longe, à cru, sans mors."
           },
           {
             "title": "Paddock Paradise",
             "href": "/paddock-paradise",
-            "body": "Un système naturel de gestion des chevaux basé sur des pistes, conçu pour reproduire la vie et les déplacements du cheval à l'état sauvage — favorisant des sabots plus sains, une meilleure forme physique, une stimulation mentale et un comportement social naturel.",
-            "image": {
-              "src": "/images/image-pension-chevaux.jpg"
-            }
+            "body": "Un système naturel de gestion des chevaux basé sur des pistes, conçu pour reproduire la vie et les déplacements du cheval à l'état sauvage — favorisant des sabots plus sains, une meilleure forme physique, une stimulation mentale et un comportement social naturel."
           }
         ]
       }
-    ],
-    "bandImage": {
-      "src": "/images/image-chevaux-foin.jpg"
-    }
+    ]
   },
   "de": {
     "hero": {
-      "title": "EquiConnected",
-      "intro": "Pferde, viel besser als Worte"
+      "title": "EquiConnected"
     },
     "banner": "Dem Pferd zuhören, vor allem anderen",
     "quickLinks": [

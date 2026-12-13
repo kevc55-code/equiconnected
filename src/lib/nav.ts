@@ -163,33 +163,3 @@ export function getPrimaryNav(locale: Locale): NavItem[] {
 export function getSecondaryNav(locale: Locale): NavItem[] {
   return secondaryDef.map((item) => localizeItem(item, locale))
 }
-
-// The header follows the original Horse naturally bar: a home icon, the main
-// menus, then one "À propos" menu holding the secondary pages, and a Contact
-// button. The full lists above still drive the mobile menu, site map and
-// sitemap.xml.
-const aboutLabel: LocalizedLabel = { fr: 'À propos', en: 'About', de: 'Über uns' }
-const aboutPaths = [
-  '/useful-information/team',
-  '/events',
-  '/connected/photo-galleries',
-  '/connected/videos',
-  '/shop',
-  '/shop/memberships',
-  '/useful-information/useful-links',
-  '/useful-information/access-contact',
-]
-
-export const contactPath = '/useful-information/access-contact'
-
-export function getHeaderNav(locale: Locale): NavItem[] {
-  const main = getPrimaryNav(locale).filter((item) => item.href !== `/${locale}`)
-  const links = new Map<string, NavLink>()
-  for (const item of getSecondaryNav(locale)) {
-    for (const link of item.children ?? [{ label: item.label, href: item.href }]) {
-      links.set(link.href.slice(locale.length + 1), link)
-    }
-  }
-  const children = aboutPaths.map((p) => links.get(p)).filter((l): l is NavLink => Boolean(l))
-  return [...main, { label: aboutLabel[locale], href: children[0].href, children }]
-}

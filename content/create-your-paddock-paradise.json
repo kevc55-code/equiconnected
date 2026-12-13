@@ -24,10 +24,7 @@
   "fr": {
     "hero": {
       "title": "Créez votre Paddock Paradise",
-      "intro": "Transformer une propriété en système de pistes commence par observer votre terrain, vos chevaux, et la manière dont les deux peuvent évoluer ensemble.",
-      "image": {
-        "src": "/images/cheval-boit-riviere.jpg"
-      }
+      "intro": "Transformer une propriété en système de pistes commence par observer votre terrain, vos chevaux, et la manière dont les deux peuvent évoluer ensemble."
     },
     "blocks": [
       {

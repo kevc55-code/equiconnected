@@ -13,12 +13,10 @@ export default function Galleries({
   items,
   viewLabel,
   locale,
-  cardBg = "bg-brand-light",
 }: {
   items: Gallery[]
   viewLabel: string
   locale: Locale
-  cardBg?: string
 }) {
   const t = getDictionary(locale)
   const [open, setOpen] = useState<Gallery | null>(null)
@@ -31,21 +29,21 @@ export default function Galleries({
 
   return (
     <>
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="grid sm:grid-cols-2 gap-6">
         {items.map((g) => {
           const count = g.photos.length
           const card = (
             <>
               <SmartImage image={{ src: g.photos[0]?.src }} />
-              <div className="px-[25px] py-5 flex items-center justify-between gap-4">
+              <div className="p-4 flex items-center justify-between gap-4">
                 <div>
-                  <h3 className="text-lg leading-snug">{g.title}</h3>
-                  <p className="text-sm">
+                  <h3 className="font-serif font-semibold">{g.title}</h3>
+                  <p className="text-xs text-ink/50">
                     {count === 0 ? t.galleryEmpty : `${count} ${count === 1 ? t.photo : t.photos}`}
                   </p>
                 </div>
                 {count > 0 ? (
-                  <span className="text-sm font-bold text-brand-darker underline underline-offset-2 whitespace-nowrap">{viewLabel}</span>
+                  <span className="text-xs font-semibold text-brand-dark whitespace-nowrap">{viewLabel} &rarr;</span>
                 ) : null}
               </div>
             </>
@@ -58,12 +56,12 @@ export default function Galleries({
                 opener.current = e.currentTarget
                 setOpen(g)
               }}
-              className={`block w-full text-left rounded-[10px] overflow-hidden shadow-card transition-transform hover:-translate-y-1 ${cardBg}`}
+              className="block w-full text-left rounded-lg overflow-hidden border border-ink/10 hover:border-brand hover:shadow-md transition-all"
             >
               {card}
             </button>
           ) : (
-            <div key={g.title} className={`rounded-[10px] overflow-hidden shadow-card ${cardBg}`}>
+            <div key={g.title} className="rounded-lg overflow-hidden border border-ink/10">
               {card}
             </div>
           )
@@ -132,7 +130,7 @@ function Viewer({ gallery, onClose, locale }: { gallery: Gallery; onClose: () =>
       }}
     >
       <div className="flex items-center justify-between px-4 py-3 text-white">
-        <p className="font-heading text-lg">
+        <p className="font-serif text-lg">
           {gallery.title}
           <span className="ml-3 text-sm text-white/60">
             {index + 1} / {total}

@@ -18,10 +18,7 @@
   "fr": {
     "hero": {
       "title": "Soin Énergétique",
-      "intro": "Le shiatsu équin — une approche holistique du cheval dans son environnement.",
-      "image": {
-        "src": "/images/papillon.jpg"
-      }
+      "intro": "Le shiatsu équin — une approche holistique du cheval dans son environnement."
     },
     "blocks": [
       {

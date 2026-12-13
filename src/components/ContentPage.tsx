@@ -11,7 +11,7 @@ export default function ContentPage({
   slug,
   tabs,
   activePath,
-  width = 'max-w-site',
+  width = 'max-w-5xl',
 }: {
   locale: Locale
   slug: string
@@ -22,19 +22,18 @@ export default function ContentPage({
   const content = getContent(locale, slug)
   return (
     <div>
-      <PageHero title={content.hero.title} intro={content.hero.intro} image={content.hero.image?.src}>
-        {tabs && activePath ? <SubNav items={tabs} active={activePath} /> : null}
-      </PageHero>
-      <Blocks blocks={content.blocks} locale={locale} width={width} />
-      {content.photos?.length ? (
-        <div className="max-w-site mx-auto px-6 pb-[50px]">
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <PageHero title={content.hero.title} intro={content.hero.intro} />
+      {tabs && activePath ? <SubNav items={tabs} active={activePath} /> : null}
+      <div className={`${width} mx-auto px-4 py-12`}>
+        <Blocks blocks={content.blocks} locale={locale} />
+        {content.photos?.length ? (
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-12">
             {content.photos.map((photo, i) => (
               <SmartImage key={i} image={photo} />
             ))}
           </div>
-        </div>
-      ) : null}
+        ) : null}
+      </div>
     </div>
   )
 }

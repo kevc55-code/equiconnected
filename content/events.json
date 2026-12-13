@@ -24,10 +24,7 @@
   "fr": {
     "hero": {
       "title": "Événements",
-      "intro": "Prochaines séances et ateliers.",
-      "image": {
-        "src": "/images/bandeau-bas-mountain-trail.jpg"
-      }
+      "intro": "Prochaines séances et ateliers."
     },
     "blocks": [
       {

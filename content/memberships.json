@@ -15,10 +15,7 @@
   "fr": {
     "hero": {
       "title": "Adhésions en Ligne",
-      "intro": "Rejoignez EquiConnected et soutenez notre mission toute l'année.",
-      "image": {
-        "src": "/images/photo-mountain-trail-003.jpg"
-      }
+      "intro": "Rejoignez EquiConnected et soutenez notre mission toute l'année."
     },
     "blocks": [
       {

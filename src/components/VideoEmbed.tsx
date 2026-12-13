@@ -26,7 +26,7 @@ export default function VideoEmbed({ label, url, locale }: { label: string; url?
 
   if (!embed) {
     return (
-      <div className="aspect-video bg-brand-dark flex items-center justify-center text-white/60 text-sm text-center px-6">
+      <div className="aspect-video rounded-lg bg-ink flex items-center justify-center text-white/60 text-sm text-center px-6">
         {label}
       </div>
     )
@@ -34,7 +34,7 @@ export default function VideoEmbed({ label, url, locale }: { label: string; url?
 
   if (playing) {
     return (
-      <div className="aspect-video overflow-hidden bg-black">
+      <div className="aspect-video rounded-lg overflow-hidden bg-black">
         <iframe
           src={embed}
           title={label}
@@ -50,15 +50,15 @@ export default function VideoEmbed({ label, url, locale }: { label: string; url?
     <button
       type="button"
       onClick={() => setPlaying(true)}
-      className="group w-full aspect-video bg-brand-dark flex flex-col items-center justify-center gap-4 text-white px-6"
+      className="group w-full aspect-video rounded-lg bg-ink flex flex-col items-center justify-center gap-4 text-white px-6"
     >
-      <span className="h-16 w-16 rounded-full bg-brand group-hover:bg-brand-darker transition-colors flex items-center justify-center">
+      <span className="h-16 w-16 rounded-full bg-brand group-hover:bg-brand-dark transition-colors flex items-center justify-center">
         <svg viewBox="0 0 24 24" className="h-7 w-7 ml-1" fill="currentColor" aria-hidden="true">
           <path d="M8 5v14l11-7z" />
         </svg>
       </span>
       <span className="text-sm md:text-base font-medium text-center">{label}</span>
-      <span className="text-xs text-white/70 max-w-md text-center">{t.videoNotice}</span>
+      <span className="text-xs text-white/50 max-w-md text-center">{t.videoNotice}</span>
     </button>
   )
 }

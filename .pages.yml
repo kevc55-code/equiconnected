@@ -1,7 +1,4 @@
 # Pages CMS editing schema. Team members have an optional "bio" (opens a pop-up on the Team page).
-# Design copied from horsenaturally.com: every page can have a banner photo (hero.image),
-# home service cards can have a photo (items[].image), the home page has a bottom photo band
-# (bandImage). Facebook link and contact email live in Réglages du site.
 media:
   input: public/images
   output: /images
@@ -13,9 +10,7 @@ content:
     path: content/settings.json
     format: json
     fields:
-      - { name: logo, label: "Logo du site (en-tête, pied de page et page « Bientôt disponible » ; laisser vide pour le logo par défaut)", type: image }
-      - { name: email, label: "Adresse e-mail de contact (affichée dans le pied de page et sur la page « Bientôt disponible »)", type: string }
-      - { name: facebook, label: "Adresse de la page Facebook, ex. https://www.facebook.com/… (laisser vide : l'icône Facebook n'est pas affichée)", type: string }
+      - { name: logo, label: "Logo du site (affiché dans l'en-tête ; laisser vide pour le logo par défaut)", type: image }
       - { name: comingSoon, label: "Site en construction — cochée : le public ne voit que la page « Bientôt disponible » (l'aperçu privé montre toujours le site complet). Décocher pour mettre le site en ligne.", type: boolean }
   - name: pages
     label: Pages du site
@@ -48,27 +43,22 @@ content:
             type: object
             fields:
               - { name: title, label: Titre, type: string }
-              - { name: intro, label: "Phrase d'introduction (sous le titre de la page ; page d'accueil : petite ligne sous le sous-titre)", type: string }
+              - { name: intro, label: "Phrase d'introduction", type: string }
               - name: image
-                label: "Grande photo d'en-tête — bandeau pleine largeur en haut de la page (toutes langues ; laisser vide pour une page sans photo)"
+                label: "Grande photo d'en-tête (page d'accueil uniquement, toutes langues)"
                 type: object
                 fields:
                   - { name: src, label: Photo, type: image }
-          - name: bandImage
-            label: "Photo du bandeau bas, au-dessus du pied de page (page d'accueil uniquement, toutes langues)"
-            type: object
-            fields:
-              - { name: src, label: Photo, type: image }
-          - { name: banner, label: "Sous-titre sous le titre (page d'accueil uniquement)", type: string }
+          - { name: banner, label: "Texte du bandeau (page d'accueil uniquement)", type: string }
           - name: quickLinks
-            label: "Liens rapides (page d'accueil uniquement — grande ligne de liens sous la photo)"
+            label: "Liens rapides (page d'accueil uniquement)"
             type: object
             list: true
             fields:
               - { name: label, label: Libellé, type: string }
               - { name: href, label: "Chemin du lien (sans préfixe de langue)", type: string }
           - name: blocks
-            label: "Blocs de contenu — mêmes blocs, dans le même ordre, dans les 3 langues (ajouter / supprimer / déplacer un bloc : le faire dans FR, EN et DE). Chaque bloc est une bande pleine largeur : « Cartes » et « Encadré » sur fond vert, les autres alternent blanc / vert pâle. Sur la page d'accueil, un bloc « Image » devient une bande photo pleine largeur."
+            label: "Blocs de contenu — mêmes blocs, dans le même ordre, dans les 3 langues (ajouter / supprimer / déplacer un bloc : le faire dans FR, EN et DE)"
             type: object
             list: true
             view:
@@ -126,11 +116,6 @@ content:
                   - { name: title, label: Titre, type: string }
                   - { name: body, label: Texte, type: text }
                   - { name: href, label: "Chemin du lien (sans préfixe de langue)", type: string }
-                  - name: image
-                    label: "Photo de la carte (blocs cartes uniquement — affichée en haut de la carte, toutes langues)"
-                    type: object
-                    fields:
-                      - { name: src, label: Photo, type: image }
                   - { name: day, label: "Jour de l'événement", type: string }
                   - { name: month, label: "Mois de l'événement", type: string }
                   - { name: detail, label: "Détail de l'événement", type: string }
@@ -166,17 +151,17 @@ content:
             type: object
             fields:
               - { name: title, label: Titre, type: string }
-              - { name: intro, label: "Phrase d'introduction (sous le titre de la page ; page d'accueil : petite ligne sous le sous-titre)", type: string }
-          - { name: banner, label: "Sous-titre sous le titre (page d'accueil uniquement)", type: string }
+              - { name: intro, label: "Phrase d'introduction", type: string }
+          - { name: banner, label: "Texte du bandeau (page d'accueil uniquement)", type: string }
           - name: quickLinks
-            label: "Liens rapides (page d'accueil uniquement — grande ligne de liens sous la photo)"
+            label: "Liens rapides (page d'accueil uniquement)"
             type: object
             list: true
             fields:
               - { name: label, label: Libellé, type: string }
               - { name: href, label: "Chemin du lien (sans préfixe de langue)", type: string }
           - name: blocks
-            label: "Blocs de contenu — mêmes blocs, dans le même ordre, dans les 3 langues (ajouter / supprimer / déplacer un bloc : le faire dans FR, EN et DE). Chaque bloc est une bande pleine largeur : « Cartes » et « Encadré » sur fond vert, les autres alternent blanc / vert pâle. Sur la page d'accueil, un bloc « Image » devient une bande photo pleine largeur."
+            label: "Blocs de contenu — mêmes blocs, dans le même ordre, dans les 3 langues (ajouter / supprimer / déplacer un bloc : le faire dans FR, EN et DE)"
             type: object
             list: true
             view:
@@ -206,7 +191,7 @@ content:
                 label: Image
                 type: object
                 fields:
-                  - { name: caption, label: "Légende (la photo se règle dans la section Français)", type: string }
+                  - { name: caption, label: "Légende (la photo se règle dans English)", type: string }
               - { name: text, label: "Texte de la citation (blocs citation)", type: text }
               - { name: author, label: "Auteur de la citation", type: string }
               - { name: label, label: "Titre de la vidéo", type: string }

@@ -18,10 +18,7 @@
   "fr": {
     "hero": {
       "title": "Travail au Sol",
-      "intro": "Avant la selle, tout se joue au sol.",
-      "image": {
-        "src": "/images/education-jeune-cheval-5.jpg"
-      }
+      "intro": "Avant la selle, tout se joue au sol."
     },
     "blocks": [
       {

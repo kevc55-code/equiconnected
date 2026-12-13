@@ -13,10 +13,7 @@
   },
   "fr": {
     "hero": {
-      "title": "Vidéos",
-      "image": {
-        "src": "/images/photo-mountain-trail-002.jpg"
-      }
+      "title": "Vidéos"
     },
     "blocks": [
       {

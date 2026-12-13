@@ -18,10 +18,7 @@
   "fr": {
     "hero": {
       "title": "Coaching Individuel",
-      "intro": "Des séances individuelles au sol, avec un cheval comme miroir.",
-      "image": {
-        "src": "/images/photo-mountain-trail-012.jpg"
-      }
+      "intro": "Des séances individuelles au sol, avec un cheval comme miroir."
     },
     "blocks": [
       {

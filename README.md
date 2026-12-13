@@ -23,19 +23,6 @@ All page text and photos live in the `content/` folder — one JSON file per pag
 
 Body text supports simple formatting: a blank line starts a new paragraph, lines starting with `- ` become bullet points, and `**bold**` makes text bold.
 
-### Where photos and texts appear
-
-The design follows the original Horse naturally site (horsenaturally.com). In the French section of each page:
-
-- **Grande photo d'en-tête** — the full-width banner at the top of the page (on the home page, the big photo under the title). Leave it empty for a page without a banner, as on the legal pages.
-- **Phrase d'introduction** — the line under the page title (on the home page, the small line under the subtitle).
-- **Blocs de contenu** — each block is a full-width band. "Cartes" and "Encadré" blocks sit on the green band; the others alternate white and pale green automatically. On the home page an "Image" block becomes a full-width photo strip.
-- **Photo de la carte** — the photo at the top of each card (home page services).
-- **Photo du bandeau bas** — home page only, the photo strip above the footer.
-- **Galeries** — on the Galeries Photo page, each gallery's first photo is its cover.
-
-In **Réglages du site**: the logo, the contact email shown in the footer and on the coming-soon page, and the Facebook page address (the Facebook icon only appears once it is filled in).
-
 Anything structural — new pages, navigation changes, design tweaks — still needs a developer.
 
 ## Coming-soon mode and private preview
@@ -66,9 +53,7 @@ npm run typecheck
 
 - Routes live under `src/app/[locale]/` and render content from `content/*.json` via `src/lib/content.ts`.
 - Page content is a list of typed blocks rendered by `src/components/Blocks.tsx` (text, split, image, quotes, blockquote, cards, video, team, events, galleries, highlight).
-- Each block renders as a full-width band; `toneFor` in `Blocks.tsx` picks its colour. Colours and fonts (Poppins headings, Roboto text, self-hosted in `src/fonts`) are in `tailwind.config.ts`.
-- Navigation labels and UI strings (buttons, footer) are code-owned: `src/lib/nav.ts` and `src/lib/dictionary.ts`. The header shows the main menus plus one "À propos" menu built from the secondary pages (`getHeaderNav`).
-- Any new content field must also be added to `.pages.yml` (French section, and the English/German sections if it is translated), or editors can't see or change it.
+- Navigation labels and UI strings (buttons, footer) are code-owned: `src/lib/nav.ts` and `src/lib/dictionary.ts`.
 - Languages: `fr` (default — the bare domain redirects there via `public/index.html`), `en`, `de` — set in `src/lib/i18n.ts`. Each locale is its own root layout (`src/app/[locale]/layout.tsx`) so `<html lang>` is correct.
 - `npm run build` also runs `scripts/postbuild.mjs`: it shrinks photos wider than 2000px in `out/images` (originals untouched) and installs the trilingual 404 page from `scripts/404.html`.
 - Page titles/descriptions come from each page's CMS hero via `src/lib/metadata.ts`; `sitemap.xml` and `robots.txt` are generated from the menus.

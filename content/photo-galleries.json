@@ -30,10 +30,7 @@
   },
   "fr": {
     "hero": {
-      "title": "Galeries Photo",
-      "image": {
-        "src": "/images/photo-mountain-trail-004.jpg"
-      }
+      "title": "Galeries Photo"
     },
     "blocks": [
       {

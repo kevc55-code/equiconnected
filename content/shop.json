@@ -20,10 +20,7 @@
   "fr": {
     "hero": {
       "title": "Boutique",
-      "intro": "Soutenez l'association et sa mission.",
-      "image": {
-        "src": "/images/champ-mais.jpg"
-      }
+      "intro": "Soutenez l'association et sa mission."
     },
     "blocks": [
       {
