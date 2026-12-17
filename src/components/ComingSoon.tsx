@@ -32,7 +32,7 @@ export default function ComingSoon({ locale }: { locale: Locale }) {
       <a href="mailto:secretaire@equiconnected.org" className="mt-1 underline hover:text-brand-light">
         secretaire@equiconnected.org
       </a>
-      <nav className="mt-12 flex gap-2" aria-label="Language">
+      <nav translate="no" className="notranslate mt-12 flex gap-2" aria-label="Language">
         {locales.map((l) => (
           <Link
             key={l}

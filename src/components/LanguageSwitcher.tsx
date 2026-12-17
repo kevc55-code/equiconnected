@@ -8,7 +8,11 @@ export default function LanguageSwitcher({ locale, compact = false }: { locale: 
   const pathname = usePathname()
 
   return (
-    <div className={compact ? "flex items-center gap-1" : "flex items-center gap-1 border-l border-white/20 pl-4"}>
+    // Browser auto-translate reads "EN" and "DE" as words ("in", "of"), so keep it off the codes.
+    <div
+      translate="no"
+      className={`notranslate flex items-center gap-1 ${compact ? '' : 'border-l border-white/20 pl-4'}`}
+    >
       {locales.map((l) => (
         <Link
           key={l}
