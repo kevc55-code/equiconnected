@@ -1,5 +1,31 @@
 {
   "label": "Soins naturels — Dentisterie",
+  "fr": {
+    "hero": {
+      "title": "Dentisterie",
+      "intro": "Les techniciens dentaires équins : de véritables professionnels à l'écoute"
+    },
+    "blocks": [
+      {
+        "type": "split",
+        "body": "Les techniciens dentaires équins, formés et regroupés au sein d'une fédération en France, réalisent les soins dentaires **sans sédation** en utilisant le même matériel professionnel qu'un vétérinaire, qui préférerait sédater le cheval avec un produit chimique.\n\nUn technicien consciencieux saura aussi passer la main à un vétérinaire lorsque la situation l'exige.",
+        "image": {
+          "src": "/images/dentisterie-technicienne.jpg",
+          "caption": "Une technicienne dentaire à l'œuvre, ici pour une intervention interdentaire"
+        }
+      },
+      {
+        "type": "text",
+        "heading": "Signes indiquant qu'un cheval a besoin de soins dentaires",
+        "body": "- Le cheval recrache des aliments partiellement mâchés (embouage)\n- Le cheval perd du poids malgré une bonne alimentation\n- Le cheval secoue la tête\n- Le cheval bave excessivement ou a mauvaise haleine\n- Le cheval présente un gonflement facial, un écoulement nasal ou des changements de comportement\n\nLes problèmes dentaires peuvent se manifester par des troubles du comportement tels que des secousses de tête, une résistance au mors et de mauvaises performances sous la selle. Les soins dentaires ne sont pas seulement réactifs (traiter les problèmes visibles) mais aussi préventifs. Des contrôles réguliers permettent de détecter les problèmes avant qu'ils ne s'aggravent.\n\nAssociez les soins dentaires à une bonne alimentation : par exemple, une alimentation fibreuse comme le foin favorise l'usure naturelle des dents.\n\nDes soins dentaires réguliers pour les chevaux ne sont pas optionnels ; ils sont essentiels à leur santé, leurs performances et leur bien-être. Sans cela, les chevaux peuvent souffrir de douleurs, d'une digestion inefficace, de troubles du comportement, de perte de poids et de maladies dentaires plus graves. \n\nEn planifiant des contrôles réguliers, en limant les dents si nécessaire et en travaillant avec un professionnel qualifié, vous pouvez significativement améliorer la qualité de vie et la longévité de votre cheval. **De bons soins dentaires peuvent prolonger la vie d'un cheval de 5 à 15 ans** en prévenant la douleur et la maladie."
+      },
+      {
+        "type": "text",
+        "heading": "À quelle fréquence faut-il les réaliser ?",
+        "body": "La plupart des chevaux adultes devraient bénéficier d'un examen dentaire au moins une fois par an. Chez les jeunes chevaux, les premiers soins dentaires peuvent débuter vers l'âge de deux ans, en surveillant attentivement leur capacité à tolérer l'intervention. Nous sélectionnons des techniciens dentaires qualifiés qui n'utiliseront pas de tranquillisants chimiques, sauf dans les cas plus complexes nécessitant l'intervention d'un vétérinaire équin avec sédation.\n\nLes jeunes chevaux (qui perdent encore leurs dents de lait) ou les chevaux de haut niveau peuvent nécessiter un contrôle tous les 6 mois.\n\nPour les chevaux très âgés, la fréquence dépend de l'usure, de l'alignement et du risque de maladie."
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Dentistry",
@@ -8,10 +34,10 @@
     "blocks": [
       {
         "type": "split",
+        "body": "Equine dental technicians, trained and grouped within a federation in France, perform dental care **without sedation** using the same professional equipment as a veterinarian who would prefer to sedate the horse with a chemical product.\n\nA conscientious technician will also know when to hand over to a veterinarian when the situation requires it.",
         "image": {
           "caption": "A dental technician at work, caring for a defective tooth"
-        },
-        "body": "Equine dental technicians, trained and grouped within a federation in France, perform dental care **without sedation** using the same professional equipment as a veterinarian who would prefer to sedate the horse with a chemical product.\n\nA conscientious technician will also know when to hand over to a veterinarian when the situation requires it."
+        }
       },
       {
         "type": "text",
@@ -25,32 +51,6 @@
       }
     ]
   },
-  "fr": {
-    "hero": {
-      "title": "Dentisterie",
-      "intro": "Les techniciens dentaires équins : de véritables professionnels à l'écoute."
-    },
-    "blocks": [
-      {
-        "type": "split",
-        "image": {
-          "caption": "Une technicienne dentaire à l'œuvre, ici pour le soin d'une dent défectueuse",
-          "src": "/images/dentisterie-technicienne.jpg"
-        },
-        "body": "Les techniciens dentaires équins, formés et regroupés au sein d'une fédération en France, réalisent les soins dentaires **sans sédation** en utilisant le même matériel professionnel qu'un vétérinaire, qui préférerait sédater le cheval avec un produit chimique.\n\nUn technicien consciencieux saura aussi passer la main à un vétérinaire lorsque la situation l'exige."
-      },
-      {
-        "type": "text",
-        "heading": "Signes indiquant qu'un cheval a besoin de soins dentaires",
-        "body": "- Le cheval recrache des aliments partiellement mâchés (embouage).\n- Le cheval perd du poids malgré une bonne alimentation.\n- Le cheval secoue la tête.\n- Le cheval bave excessivement ou a mauvaise haleine.\n- Le cheval présente un gonflement facial, un écoulement nasal ou des changements de comportement.\n\nLes problèmes dentaires peuvent se manifester par des troubles du comportement tels que des secousses de tête, une résistance au mors et de mauvaises performances sous la selle. Les soins dentaires ne sont pas seulement réactifs (traiter les problèmes visibles) mais aussi préventifs. Des contrôles réguliers permettent de détecter les problèmes avant qu'ils ne s'aggravent.\n\nAssociez les soins dentaires à une bonne alimentation : par exemple, une alimentation fibreuse comme le foin favorise l'usure naturelle des dents.\n\nDes soins dentaires réguliers pour les chevaux ne sont pas optionnels ; ils sont essentiels à leur santé, leurs performances et leur bien-être. Sans cela, les chevaux peuvent souffrir de douleurs, d'une digestion inefficace, de troubles du comportement, de perte de poids et de maladies dentaires plus graves. En planifiant des contrôles réguliers, en limant les dents si nécessaire et en travaillant avec un professionnel qualifié, vous pouvez significativement améliorer la qualité de vie et la longévité de votre cheval. **De bons soins dentaires peuvent prolonger la vie d'un cheval de 5 à 15 ans** en prévenant la douleur et la maladie."
-      },
-      {
-        "type": "text",
-        "heading": "À quelle fréquence faut-il les réaliser ?",
-        "body": "La plupart des chevaux adultes devraient bénéficier d'un examen dentaire au moins une fois par an. Chez les jeunes chevaux, les premiers soins dentaires peuvent débuter vers l'âge de deux ans, en surveillant attentivement leur capacité à tolérer l'intervention. Nous sélectionnons des techniciens dentaires qualifiés qui n'utiliseront pas de tranquillisants chimiques, sauf dans les cas plus complexes nécessitant l'intervention d'un vétérinaire équin avec sédation.\n\nLes jeunes chevaux (qui perdent encore leurs dents de lait) ou les chevaux de haut niveau peuvent nécessiter un contrôle tous les 6 mois.\n\nPour les chevaux très âgés, la fréquence dépend de l'usure, de l'alignement et du risque de maladie."
-      }
-    ]
-  },
   "de": {
     "hero": {
       "title": "Zahnpflege",
@@ -59,10 +59,10 @@
     "blocks": [
       {
         "type": "split",
+        "body": "Pferdezahntechniker, die in Frankreich in einem Verband ausgebildet und organisiert sind, führen die Zahnpflege **ohne Sedierung** durch, mit derselben professionellen Ausrüstung wie ein Tierarzt, der das Pferd lieber mit einem chemischen Mittel sedieren würde.\n\nEin gewissenhafter Techniker weiß auch, wann er die Behandlung an einen Tierarzt übergeben sollte, wenn die Situation es erfordert.",
         "image": {
           "caption": "Eine Zahntechnikerin bei der Arbeit, hier bei der Behandlung eines defekten Zahns"
-        },
-        "body": "Pferdezahntechniker, die in Frankreich in einem Verband ausgebildet und organisiert sind, führen die Zahnpflege **ohne Sedierung** durch, mit derselben professionellen Ausrüstung wie ein Tierarzt, der das Pferd lieber mit einem chemischen Mittel sedieren würde.\n\nEin gewissenhafter Techniker weiß auch, wann er die Behandlung an einen Tierarzt übergeben sollte, wenn die Situation es erfordert."
+        }
       },
       {
         "type": "text",
