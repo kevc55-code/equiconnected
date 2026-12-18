@@ -1,5 +1,22 @@
 {
   "label": "Boutique",
+  "fr": {
+    "hero": {
+      "title": "Boutique",
+      "intro": "Aux couleurs d'EquiConnected"
+    },
+    "blocks": [
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": "Casquette  EquiConnected",
+            "body": "Disponible à la vente pour 15 €.\nRenseignements auprès de Communication@equiconnected.org"
+          }
+        ]
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Shop",
@@ -12,23 +29,6 @@
           {
             "title": "Support EquiConnected",
             "body": "Support an association valorizing the human-horse relationship"
-          }
-        ]
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Boutique",
-      "intro": "Soutenez l'association et sa mission."
-    },
-    "blocks": [
-      {
-        "type": "cards",
-        "items": [
-          {
-            "title": "Soutenir EquiConnected",
-            "body": "Soutenez une association valorisant la relation homme-cheval"
           }
         ]
       }
