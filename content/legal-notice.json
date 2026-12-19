@@ -1,5 +1,32 @@
 {
   "label": "Pied de page — Mentions légales",
+  "fr": {
+    "hero": {
+      "title": "Mentions légales"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "Éditeur",
+        "body": "Ce site est édité par l'association **EquiConnected**, association de droit local Alsace-Moselle, fondée en octobre 2025.\n\n- Siège social : Chez Horse naturally 41 route de Raedersdorf 68480 Oltingue France\n- Numéro AMALIA : A2025MUL000196\n- Contact : [secretaire@equiconnected.org](mailto:secretaire@equiconnected.org)\n\n**Directrice de la publication** :  Myriam Hertzog"
+      },
+      {
+        "type": "text",
+        "heading": "Hébergement",
+        "body": "Ce site est hébergé par **GitHub, Inc.** (GitHub Pages) :\n\n- Adresse : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis\n- Téléphone : +1 877 448 4820\n- Site web : www.github.com"
+      },
+      {
+        "type": "text",
+        "heading": "Propriété intellectuelle",
+        "body": "L'ensemble des contenus de ce site (textes, photographies, logo) est la propriété de l'association EquiConnected ou de ses contributeurs et ne peut être reproduit sans autorisation préalable. Paddock Paradise® est une marque déposée de Jaime Jackson. Communication NonViolente® est également une marque déposée."
+      },
+      {
+        "type": "text",
+        "heading": "Données personnelles",
+        "body": "Pour toute information sur le traitement des données personnelles sur ce site, consultez notre page Politique de confidentialité."
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Legal Notice"
@@ -24,33 +51,6 @@
         "type": "text",
         "heading": "Personal data",
         "body": "For information on how personal data is handled on this site, see our Privacy Policy page."
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Mentions légales"
-    },
-    "blocks": [
-      {
-        "type": "text",
-        "heading": "Éditeur",
-        "body": "Ce site est édité par l'association **EquiConnected**, association loi 1901, fondée en octobre 2025.\n\n- Siège social : [À COMPLÉTER — adresse du siège de l'association]\n- Numéro RNA : [À COMPLÉTER]\n- Contact : [secretaire@equiconnected.org](mailto:secretaire@equiconnected.org)\n\n**Directrice de la publication** : [À COMPLÉTER — nom de la Co-Présidente responsable, ex. Erika Ver Berne ou Myriam Hertzog]"
-      },
-      {
-        "type": "text",
-        "heading": "Hébergement",
-        "body": "Ce site est hébergé par **GitHub, Inc.** (GitHub Pages) :\n\n- Adresse : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis\n- Téléphone : +1 877 448 4820\n- Site web : www.github.com"
-      },
-      {
-        "type": "text",
-        "heading": "Propriété intellectuelle",
-        "body": "L'ensemble des contenus de ce site (textes, photographies, logo) est la propriété de l'association EquiConnected ou de ses contributeurs et ne peut être reproduit sans autorisation préalable. Paddock Paradise® est une marque déposée de Jaime Jackson."
-      },
-      {
-        "type": "text",
-        "heading": "Données personnelles",
-        "body": "Pour toute information sur le traitement des données personnelles sur ce site, consultez notre page Politique de confidentialité."
       }
     ]
   },
