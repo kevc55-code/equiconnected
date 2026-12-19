@@ -1,5 +1,21 @@
 {
-  "label": "Boutique — Adhésions en ligne",
+  "label": "Adhésion",
+  "fr": {
+    "hero": {
+      "title": "Adhésion en Ligne",
+      "intro": "Rejoignez l'association EquiConnected et soutenez notre mission auprès des chevaux",
+      "image": {
+        "src": "/images/logo.jpg"
+      }
+    },
+    "banner": "Au coeur de la relation",
+    "blocks": [
+      {
+        "type": "text",
+        "body": "Devenir adhérent contribue à financer nos actions dans les soins naturels, le Horsemanship, le Mountain Trail, le conseil en Paddock Paradise et le coaching équin. Les adhérents bénéficient d'une réservation prioritaire pour les ateliers et sont tenus informés via notre newsletter.\n\nLe renouvellement et l'inscription des adhésions se font en ligne — utilisez le formulaire de newsletter ci-dessous pour nous contacter et nous vous enverrons les options d'adhésion actuelles."
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Online Memberships",
@@ -9,18 +25,6 @@
       {
         "type": "text",
         "body": "Becoming a member helps fund our work across natural care, horsemanship, Mountain Trail, Paddock Paradise consulting, and equine-assisted coaching. Members receive priority booking on workshops and are kept up to date through our newsletter.\n\nMembership renewal and sign-up is handled online — use the newsletter form below to get in touch and we'll send you the current membership options."
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Adhésions en Ligne",
-      "intro": "Rejoignez EquiConnected et soutenez notre mission toute l'année."
-    },
-    "blocks": [
-      {
-        "type": "text",
-        "body": "Devenir adhérent contribue à financer nos actions dans les soins naturels, le Horsemanship, le Mountain Trail, le conseil en Paddock Paradise et le coaching équin. Les adhérents bénéficient d'une réservation prioritaire pour les ateliers et sont tenus informés via notre newsletter.\n\nLe renouvellement et l'inscription des adhésions se font en ligne — utilisez le formulaire de newsletter ci-dessous pour nous contacter et nous vous enverrons les options d'adhésion actuelles."
       }
     ]
   },
