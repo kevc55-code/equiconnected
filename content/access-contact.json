@@ -1,5 +1,18 @@
 {
   "label": "Accès et contact",
+  "fr": {
+    "hero": {
+      "title": "Accès et Contact",
+      "intro": "Nos accompagnements se font sur site ou chez vous, dans un rayon de 30 km."
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "Nous écrire",
+        "body": "- **Renseignements et réservations auprès d'Erika** :  [co-presidente2@equiconnected.org](mailto:co-presidente2@equiconnected.org) ou à asso.equiconnected@gmail.com\n- **Paiement, reçu et facture** auprès du Trésorier : [tresorier@equiconnected.org](mailto:tresorier@equiconnected.org)\n- **Autres demandes** auprès du Secrétariat : [secretaire@equiconnected.org](mailto:secretaire@equiconnected.org)\n\nNous répondons dans les plus brefs délais."
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Access & Contact",
@@ -10,19 +23,6 @@
         "type": "text",
         "heading": "Write to us",
         "body": "- **General enquiries, workshops and bookings**: [secretaire@equiconnected.org](mailto:secretaire@equiconnected.org)\n- **Co-presidency**: [co-presidente1@equiconnected.org](mailto:co-presidente1@equiconnected.org) · [co-presidente2@equiconnected.org](mailto:co-presidente2@equiconnected.org)\n- **Treasury — memberships, payments and invoices**: [tresorier@equiconnected.org](mailto:tresorier@equiconnected.org)\n\nWe reply as soon as possible."
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Accès et Contact",
-      "intro": "Nous proposons un accompagnement à la fois sur site et chez vous dans un rayon de 30 km."
-    },
-    "blocks": [
-      {
-        "type": "text",
-        "heading": "Nous écrire",
-        "body": "- **Renseignements, ateliers et réservations** : [secretaire@equiconnected.org](mailto:secretaire@equiconnected.org)\n- **Co-présidence** : [co-presidente1@equiconnected.org](mailto:co-presidente1@equiconnected.org) · [co-presidente2@equiconnected.org](mailto:co-presidente2@equiconnected.org)\n- **Trésorerie — adhésions, paiements et factures** : [tresorier@equiconnected.org](mailto:tresorier@equiconnected.org)\n\nNous vous répondons dans les meilleurs délais."
       }
     ]
   },
