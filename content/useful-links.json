@@ -1,5 +1,43 @@
 {
   "label": "Liens utiles",
+  "fr": {
+    "hero": {
+      "title": "Liens Utiles",
+      "intro": "Pour aller plus loin"
+    },
+    "blocks": [
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": "MTHA France",
+            "body": "Mountain Trail Horses Association - MTHA France, propose un Mountain Trail pratiqué avec une approche Horsemanship",
+            "href": "https://www.mtha.fr/page/2203695-presentation"
+          },
+          {
+            "title": "Jaime Jackson — AANHCP",
+            "body": "Association for the Advancement of Natural Horse Care Practices",
+            "href": "https://www.aanhcp.net/"
+          },
+          {
+            "title": "FREF - Fédération des Randonneurs Equestres de France",
+            "body": "**Une assurance qui vous suit partout, tout le temps**\n\nContrairement à d'autres licences qui ne vous couvrent que dans l'enceinte d'un club ou lors d'activités encadrées, la licence FREF-FSGT est pensée pour le randonneur et le cavalier de terrain.\n\n**Pratique individuelle couverte** : Vous êtes assuré lors de vos sorties personnelles, que vous partiez seul ou entre amis, 365 jours par an.\n**Garanties complètes** : Responsabilité Civile (pour les dommages aux tiers), Individuelle Accident (pour vos propres blessures) et Assistance.\nProtection juridique : Une sécurité supplémentaire pour pratiquer votre passion l'esprit serein.",
+            "href": "https://federation-randonneurs-equestre-france.fr/licences-2026-2027/pourquoi-prendre-votre-licence-a-la-fref-fsgt"
+          },
+          {
+            "title": "Fédération Française des Techniciens Dentaires Equins",
+            "body": "L'organisme professionnel qui forme et regroupe les techniciens dentaires équins en France",
+            "href": "https://www.fftde.fr/page/952176-presentation"
+          },
+          {
+            "title": "Ohm Bioalternatives",
+            "body": "Une vocation centrée sur le cheval, au service de toutes les espèces en coévolution\nUne approche globale, respectueuse de l’environnement\nHaut de gamme",
+            "href": "https://www.ohm-bioalternatives.com/"
+          }
+        ]
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Useful Links",
@@ -20,31 +58,6 @@
           {
             "title": "French equine dental technician federation",
             "body": "The professional body training and grouping equine dental technicians in France."
-          }
-        ]
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Liens Utiles",
-      "intro": "Organisations et ressources référencées dans notre travail."
-    },
-    "blocks": [
-      {
-        "type": "cards",
-        "items": [
-          {
-            "title": "MTHA France",
-            "body": "La fédération proposant un Mountain Trail pratiqué avec une approche Horsemanship."
-          },
-          {
-            "title": "Jaime Jackson — recherches sur le Paddock Paradise",
-            "body": "Les études d'origine sur le déplacement du cheval sauvage qui ont façonné le concept de Paddock Paradise."
-          },
-          {
-            "title": "Fédération française des techniciens dentaires équins",
-            "body": "L'organisme professionnel qui forme et regroupe les techniciens dentaires équins en France."
           }
         ]
       }
