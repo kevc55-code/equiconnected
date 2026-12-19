@@ -1,5 +1,47 @@
 {
   "label": "Pied de page — Politique de confidentialité",
+  "fr": {
+    "hero": {
+      "title": "Politique de confidentialité"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "Qui sommes-nous",
+        "body": "Le responsable du traitement est l'association **EquiConnected**, association de droit local Alsace-Moselle\n\nAdresse : chez Horse naturally 41 route de Raedersdorf 68480 Oltingue France\n\nContact pour toute question ou demande relative à vos données : [secretaire@equiconnected.org](mailto:secretaire@equiconnected.org)"
+      },
+      {
+        "type": "text",
+        "heading": "Quelles données collectons-nous, et pourquoi",
+        "body": "Ce site ne nécessite aucun compte et ne vous suit pas à des fins publicitaires.\n\n- **Newsletter** : si vous vous abonnez, nous collectons votre adresse email et la langue du site utilisée lors de l'inscription, sur la base de votre consentement, afin de vous envoyer notre newsletter. Vous pouvez vous désabonner à tout moment grâce au lien présent en bas de chaque newsletter, ou en nous écrivant à l'adresse ci-dessus.\n- **Contact par email** : si vous nous écrivez, nous recevons vos nom, adresse email et message, uniquement pour répondre à votre demande.\n\nNous ne collectons rien d'autre, et nous ne vendons ni ne partageons jamais vos données à des fins commerciales."
+      },
+      {
+        "type": "text",
+        "heading": "Durées de conservation",
+        "body": "- Adresses newsletter : jusqu'à votre désabonnement. Ensuite, votre adresse est conservée comme « désabonnée », pour respecter votre choix et ne plus vous écrire ; vous pouvez en demander l'effacement complet à tout moment.\n- Demandes de contact : au maximum 12 mois après notre dernier échange, puis suppression."
+      },
+      {
+        "type": "text",
+        "heading": "Traitement de vos données",
+        "body": "- **Hébergement** : ce site est hébergé par GitHub, Inc. (États-Unis) via GitHub Pages, dans le cadre de clauses contractuelles types pour les transferts internationaux. GitHub enregistre l'adresse IP des visiteurs dans ses journaux serveur à des fins de sécurité.\n- **Messagerie** : les emails que vous nous envoyez sont reçus et conservés dans nos boîtes mail, hébergées par OVHcloud (OVH SAS, société française basée à Roubaix).\n- **Stockage de la newsletter** : les adresses email des abonnés sont stockées dans une base de données Supabase (région UE, Paris).\n- **Envoi de la newsletter** : l'envoi est assuré par Brevo (Brevo SAS, société française, Paris). Lorsque vous vous abonnez, votre adresse email et votre langue lui sont transmises automatiquement, uniquement pour envoyer la newsletter et gérer les désinscriptions et les adresses invalides. Brevo fournit à l'association des statistiques d'envoi (ouvertures et clics). Brevo agit comme sous-traitant, dans le cadre d'un accord de traitement des données conforme au RGPD.\n- **Vidéos intégrées** : les vidéos YouTube ou Vimeo ne se chargent que si vous cliquez sur lecture. Dès lors, ce fournisseur peut traiter votre adresse IP et déposer des cookies selon sa propre politique de confidentialité.\n\nCes prestataires agissent comme sous-traitants pour notre compte et ne peuvent pas utiliser vos données pour leurs propres besoins."
+      },
+      {
+        "type": "text",
+        "heading": "Cookies",
+        "body": "Ce site ne dépose **aucun cookie de suivi ou publicitaire**. Notre hébergeur ne dépose pas non plus de cookie et les vidéos intégrées ne chargent rien avant que vous cliquiez sur lecture. C'est pourquoi ce site n'affiche pas de bandeau cookies — il n'y a rien à consentir."
+      },
+      {
+        "type": "text",
+        "heading": "Vos droits",
+        "body": "Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement et de portabilité de vos données, d'un droit d'opposition et de limitation du traitement, ainsi que du droit de retirer votre consentement à tout moment. Pour exercer ces droits, contactez-nous à l'adresse indiquée ci-dessus.\n\nVous pouvez également adresser une réclamation à la **CNIL** (cnil.fr)."
+      },
+      {
+        "type": "text",
+        "heading": "Mises à jour",
+        "body": "Cette politique pourra être mise à jour au fil de l'évolution du site. Dernière mise à jour : Décembre 2026"
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Privacy Policy"
@@ -39,48 +81,6 @@
         "type": "text",
         "heading": "Updates",
         "body": "This policy may be updated as the site evolves. Last updated: [TO FILL — date when published]."
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Politique de confidentialité"
-    },
-    "blocks": [
-      {
-        "type": "text",
-        "heading": "Qui sommes-nous",
-        "body": "Le responsable du traitement est l'association **EquiConnected**, association loi 1901.\n\nAdresse : [À COMPLÉTER — adresse du siège de l'association]\n\nContact pour toute question ou demande relative à vos données : [secretaire@equiconnected.org](mailto:secretaire@equiconnected.org)"
-      },
-      {
-        "type": "text",
-        "heading": "Quelles données collectons-nous, et pourquoi",
-        "body": "Ce site ne nécessite aucun compte et ne vous suit pas à des fins publicitaires.\n\n- **Newsletter** : si vous vous abonnez, nous collectons votre adresse email et la langue du site utilisée lors de l'inscription, sur la base de votre consentement, afin de vous envoyer notre newsletter. Vous pouvez vous désabonner à tout moment grâce au lien présent en bas de chaque newsletter, ou en nous écrivant à l'adresse ci-dessus.\n- **Contact par email** : si vous nous écrivez, nous recevons vos nom, adresse email et message, uniquement pour répondre à votre demande.\n\nNous ne collectons rien d'autre, et nous ne vendons ni ne partageons jamais vos données à des fins commerciales."
-      },
-      {
-        "type": "text",
-        "heading": "Durées de conservation",
-        "body": "- Adresses newsletter : jusqu'à votre désabonnement. Ensuite, votre adresse n'est conservée que comme « désabonnée », pour respecter votre choix et ne plus vous écrire ; vous pouvez en demander l'effacement complet à tout moment.\n- Demandes de contact : au maximum 12 mois après notre dernier échange, puis suppression."
-      },
-      {
-        "type": "text",
-        "heading": "Qui traite vos données",
-        "body": "- **Hébergement** : ce site est hébergé par GitHub, Inc. (États-Unis) via GitHub Pages, dans le cadre de clauses contractuelles types pour les transferts internationaux. GitHub enregistre l'adresse IP des visiteurs dans ses journaux serveur à des fins de sécurité.\n- **Messagerie** : les emails que vous nous envoyez sont reçus et conservés dans nos boîtes mail, hébergées par OVHcloud (OVH SAS, société française basée à Roubaix).\n- **Stockage de la newsletter** : les adresses email des abonnés sont stockées dans une base de données Supabase (région UE, Paris).\n- **Envoi de la newsletter** : l'envoi est assuré par Brevo (Brevo SAS, société française, Paris). Lorsque vous vous abonnez, votre adresse email et votre langue lui sont transmises automatiquement, uniquement pour envoyer la newsletter et gérer les désinscriptions et les adresses invalides. Brevo fournit à l'association des statistiques d'envoi (ouvertures et clics). Brevo agit comme sous-traitant, dans le cadre d'un accord de traitement des données conforme au RGPD.\n- **Vidéos intégrées** : les vidéos YouTube ou Vimeo ne se chargent que si vous cliquez sur lecture. Dès lors, ce fournisseur peut traiter votre adresse IP et déposer des cookies selon sa propre politique de confidentialité.\n\nCes prestataires agissent comme sous-traitants pour notre compte et ne peuvent pas utiliser vos données pour leurs propres besoins."
-      },
-      {
-        "type": "text",
-        "heading": "Cookies",
-        "body": "Ce site ne dépose **aucun cookie de suivi ou publicitaire**. Notre hébergeur ne dépose pas non plus de cookie, et les vidéos intégrées ne chargent rien avant que vous cliquiez sur lecture. C'est pourquoi ce site n'affiche pas de bandeau cookies — il n'y a rien à consentir."
-      },
-      {
-        "type": "text",
-        "heading": "Vos droits",
-        "body": "Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement et de portabilité de vos données, d'un droit d'opposition et de limitation du traitement, ainsi que du droit de retirer votre consentement à tout moment. Pour exercer ces droits, contactez-nous à l'adresse indiquée ci-dessus.\n\nVous pouvez également adresser une réclamation à la **CNIL** (cnil.fr)."
-      },
-      {
-        "type": "text",
-        "heading": "Mises à jour",
-        "body": "Cette politique pourra être mise à jour au fil de l'évolution du site. Dernière mise à jour : [À COMPLÉTER — date de publication]."
       }
     ]
   },
