@@ -32,13 +32,13 @@
         "image": {
           "src": "/images/home-abri-chevaux.jpg",
           "caption": "Des chevaux au repos sous l'abri",
-          "ratio": "16/9"
+          "ratio": "21/9"
         }
       },
       {
         "type": "split",
         "heading": "Notre approche",
-        "body": "**L'association EquiConnected** a été fondée en octobre 2025. Son objectif principal est de promouvoir des **relations harmonieuses entre chevaux et humains**. En effet, quel cavalier n'a jamais rêvé de s'entendre avec son cheval au point de ne faire qu'un avec sa monture ?\n\nNos parcours respectifs nous ont donné envie d'aller plus loin dans la connexion avec les animaux. Nous avons donc beaucoup observé les chevaux, ouvert notre esprit à d'autres possibilités en nous inspirant de la connexion que certains entretiennent avec leurs chevaux en liberté. Et nous avons ressenti une immense joie.\n\nDe toute évidence, le cheval mérite d'être mieux compris en tant qu'animal sensible. Il a beaucoup à nous apprendre pour peu que nous sachions l'écouter.\n\nPour cela, nous nous sommes inspirées de la **célèbre pyramide de Maslow**, que nous avons **adaptée aux chevaux.**\n\nNos accompagnements sont basés sur les besoins mis en évidence dans cette pyramide, sachant qu'un cheval ne peut être disponible pour des relations inter-espèces harmonieuses que si ses besoins des strates inférieures sont satisfaites à 80% au moins. C'est à ce moment qu'il est en capacité de nous offrir le meilleur de lui-même pour des activités telles que :\n\n- Horsemanship\n- Mountain Trail\n- Coaching équin",
+        "body": "**L'association EquiConnected** a été fondée en octobre 2025. Son objectif principal est de promouvoir des **relations harmonieuses entre chevaux et humains**. En effet, quel cavalier n'a pas rêvé de s'entendre avec son cheval au point de ne faire qu'un avec sa monture ?\n\nNos parcours respectifs nous ont donné envie d'aller plus loin dans la connexion avec les animaux. Nous avons donc beaucoup observé les chevaux, ouvert notre esprit à d'autres possibilités en nous inspirant de la connexion que certains entretiennent avec leurs chevaux en liberté. Et nous avons ressenti une immense joie.\n\nDe toute évidence, le cheval mérite d'être mieux compris en tant qu'animal sensible. Il a beaucoup à nous apprendre pour peu que nous sachions l'écouter.\n\nPour cela, nous nous sommes inspirées de la **célèbre pyramide de Maslow**, que nous avons **adaptée aux chevaux.**\n\nNos accompagnements sont basés sur les besoins mis en évidence dans cette pyramide, sachant qu'un cheval ne peut être disponible pour des relations inter-espèces harmonieuses que si ses besoins des strates inférieures sont satisfaites à 80% au moins. C'est à ce moment qu'il est en capacité de nous offrir le meilleur de lui-même pour des activités telles que :\n\n- Horsemanship\n- Mountain Trail\n- Coaching équin",
         "imageSide": "right",
         "image": {
           "src": "/images/Horse Maslow's hierarchy pyramid illustration - copie.png",
@@ -53,7 +53,7 @@
       },
       {
         "type": "cards",
-        "heading": "Nos services d'accompagnement",
+        "heading": "Nos accompagnements",
         "items": [
           {
             "title": "Coaching équin",
