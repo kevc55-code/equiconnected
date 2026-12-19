@@ -1,52 +1,9 @@
 {
-  "label": "L'Équipe",
-  "en": {
-    "hero": {
-      "title": "The Team",
-      "intro": "The people behind EquiConnected."
-    },
-    "blocks": [
-      {
-        "type": "team",
-        "members": [
-          {
-            "name": "Myriam Hertzog",
-            "role": "Co-President",
-            "image": {}
-          },
-          {
-            "name": "Erika Ver Berne",
-            "role": "Co-President",
-            "image": {}
-          },
-          {
-            "name": "Virginie Tièche",
-            "role": "Secretary",
-            "image": {}
-          },
-          {
-            "name": "Xavier Wittig",
-            "role": "Treasurer",
-            "image": {}
-          },
-          {
-            "name": "Agnès Gamp",
-            "role": "Assessor",
-            "image": {}
-          },
-          {
-            "name": "Laure Flota",
-            "role": "Social Media",
-            "image": {}
-          }
-        ]
-      }
-    ]
-  },
+  "label": "Le Comité de Direction",
   "fr": {
     "hero": {
-      "title": "L'Équipe",
-      "intro": "Les personnes derrière EquiConnected."
+      "title": "Le Comité de Direction",
+      "intro": "Les différents talents à l'oeuvre"
     },
     "blocks": [
       {
@@ -57,14 +14,16 @@
             "role": "Co-Présidente",
             "image": {
               "src": "/images/equipe-myriam-hertzog.jpg"
-            }
+            },
+            "bio": "Après avoir créé et co-géré avec son mari la pension pour chevaux Paddock Paradise Horse naturally, au bout d'un parcours professionnel évolutif vers le management, Myriam a eu envie de partager et de transmettre ses connaissances à travers l'association EquiConnected.\n\nCoach professionnel certifié par l'ICN Business school de Nancy-Metz, formée à la Communication NonViolente® de Marschall B. Rosenberg, elle a également suivi la formation de Coach équin EquiVivencia® et a une belle expérience dans les soins au naturel pour les chevaux et les humains."
           },
           {
             "name": "Erika Ver Berne",
             "role": "Co-Présidente",
             "image": {
               "src": "/images/equipe-erika-ver-berne.jpg"
-            }
+            },
+            "bio": "Erika est autant à l’aise dans le domaine du Horsemanship que dans celui de l’équicoaching, animée depuis toujours par une profonde passion pour le monde sensible et intuitif des chevaux.\n\nAprès une carrière professionnelle dans un environnement international, elle met aujourd’hui en œuvre sa compréhension fine de la communication humaine, de la diversité culturelle et du coaching équin, enrichie par une formation approfondie en horsemanship, equicoaching et bien-être équin.\n\nAprès avoir vécu 30 ans en Suisse, elle a créé une structure équestre aménagée en Paddock Paradise dans son pays natal la Belgique, plaçant le bien-être du cheval, la confiance et la connexion au cœur de son approche, toujours dans le respect du cheval.\nDe retour en Suisse, dans la région des trois frontières depuis 2024, elle poursuit pleinement sa passion, principalement en France mais aussi en Suisse et en Allemagne.\n\nErika accompagne adultes et enfants en français, anglais, allemand et néerlandais."
           },
           {
             "name": "Virginie Tièche",
@@ -77,22 +36,59 @@
             "name": "Xavier Wittig",
             "role": "Trésorier",
             "image": {
-              "src": "/images/equipe-xavier-wittig.jpg"
+              "src": "/images/Xavier dans tractopelle.JPG"
+            },
+            "bio": "Xavier a d'abord développé ses activités agricoles de polyculture-élevage d'ovins dès son installation. Il s'est ensuite orienté vers la pension pour chevaux lors de sa rencontre avec Myriam en 2014 et a fondé Horse naturally avec elle ; pension qu'il gère encore aujourd'hui.\nIl est également un fin et fier optimisateur d'aménagements en tout genre : pistes, accès, machines...\nRejoindre l'association a été une évidence pour lui, notamment pour favoriser les activités d'EquiConnected, domiciliée chez Horse naturally.\n"
+          },
+          {
+            "name": "Daniela Cattola",
+            "role": "Communication",
+            "image": {
+              "src": "/images/IMG_8291.jpg"
             }
+          },
+          {
+            "image": {
+              "src": "/images/logo.jpg"
+            },
+            "bio": "Au coeur de la relation"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "hero": {
+      "title": "The Team",
+      "intro": "The people behind EquiConnected."
+    },
+    "blocks": [
+      {
+        "type": "team",
+        "members": [
+          {
+            "name": "Myriam Hertzog",
+            "role": "Co-President"
+          },
+          {
+            "name": "Erika Ver Berne",
+            "role": "Co-President"
+          },
+          {
+            "name": "Virginie Tièche",
+            "role": "Secretary"
+          },
+          {
+            "name": "Xavier Wittig",
+            "role": "Treasurer"
           },
           {
             "name": "Agnès Gamp",
-            "role": "Assesseure",
-            "image": {
-              "src": "/images/equipe-agnes-gamp.jpg"
-            }
+            "role": "Assessor"
           },
           {
             "name": "Laure Flota",
-            "role": "Réseaux sociaux",
-            "image": {
-              "src": "/images/equipe-laure-flota.jpg"
-            }
+            "role": "Social Media"
           }
         ]
       }
