@@ -1,33 +1,5 @@
 {
   "label": "Galeries photo",
-  "en": {
-    "hero": {
-      "title": "Photo Galleries"
-    },
-    "blocks": [
-      {
-        "type": "galleries",
-        "viewLabel": "View gallery",
-        "items": [
-          {
-            "title": "Pension Paddock Paradise"
-          },
-          {
-            "title": "Mountain Trail — 25 obstacles"
-          },
-          {
-            "title": "Educating the young horse"
-          },
-          {
-            "title": "Horses and their people"
-          },
-          {
-            "title": "The farm and nature"
-          }
-        ]
-      }
-    ]
-  },
   "fr": {
     "hero": {
       "title": "Galeries Photo"
@@ -83,40 +55,10 @@
                 "src": "/images/cheval-noir-enclos.jpg"
               },
               {
-                "src": "/images/poneys.jpg"
-              },
-              {
                 "src": "/images/box-quatre-chevaux.jpg"
               },
               {
                 "src": "/images/image-chevaux-foin.jpg"
-              },
-              {
-                "src": "/images/image-foret-cheval-droite.jpg"
-              },
-              {
-                "src": "/images/terrain-entrainement-chevaux.jpg"
-              },
-              {
-                "src": "/images/palissade-terrain-entrainement.jpg"
-              },
-              {
-                "src": "/images/aire-douche-cheval.jpg"
-              },
-              {
-                "src": "/images/armoires-individuelles.jpg"
-              },
-              {
-                "src": "/images/toilettes-seches.jpg"
-              },
-              {
-                "src": "/images/table-chaise-nature-detente.jpg"
-              },
-              {
-                "src": "/images/club-house.jpg"
-              },
-              {
-                "src": "/images/remorque-chevaux.jpg"
               }
             ]
           },
@@ -133,13 +75,7 @@
                 "src": "/images/mountain-trail-cheval-bac-sable.jpg"
               },
               {
-                "src": "/images/galerie-mountain-trail-1.jpg"
-              },
-              {
                 "src": "/images/bandeau-mountain-trail.jpg"
-              },
-              {
-                "src": "/images/photo-mountain-trail-002.jpg"
               },
               {
                 "src": "/images/photo-mountain-trail-003.jpg"
@@ -186,112 +122,105 @@
             ]
           },
           {
-            "title": "Éducation du jeune cheval",
+            "title": "La ferme et son environnement",
             "photos": [
               {
-                "src": "/images/education-jeune-cheval-3.jpg"
+                "src": "/images/moutons.jpg",
+                "caption": "Agneaux nés au pré"
               },
               {
-                "src": "/images/education-jeune-cheval-4.jpg"
+                "src": "/images/photo-kevin.jpg",
+                "caption": "Elevage de moutons"
               },
               {
-                "src": "/images/education-jeune-cheval-5.jpg"
+                "src": "/images/photo-xavier.jpg",
+                "caption": "Fânage du foin"
               },
               {
-                "src": "/images/education-jeune-cheval-7.jpg"
+                "src": "/images/champs-foin.jpg",
+                "caption": "Production maison de foin"
               },
               {
-                "src": "/images/education-jeune-cheval-8.jpg"
+                "src": "/images/recolte-foin.jpg",
+                "caption": "Andainage du foin"
               },
               {
-                "src": "/images/femme-cheval-noir.jpg"
+                "src": "/images/champ-mais.jpg",
+                "caption": "Culture de maïs"
               },
               {
-                "src": "/images/naiade-du-bonheur.jpg"
+                "src": "/images/bois.jpg",
+                "caption": "Production de bois"
               },
               {
-                "src": "/images/rousseline-belle-jument-ps-12-ans.jpg"
+                "src": "/images/image-elevage-productions.jpg",
+                "caption": "Production de foin"
+              },
+              {
+                "src": "/images/jardin-permaculture.jpg",
+                "caption": "Potager en permaculture"
+              },
+              {
+                "src": "/images/femme-serre-plantes.jpg",
+                "caption": "Serre"
+              },
+              {
+                "src": "/images/plantations.jpg",
+                "caption": "Production de pommes de terre"
+              },
+              {
+                "src": "/images/jeunes-arbres.jpg",
+                "caption": "Jeune haie fruitière"
+              },
+              {
+                "src": "/images/chataigner.jpg",
+                "caption": "Jeune plaqueminier"
+              },
+              {
+                "src": "/images/herisson.jpg",
+                "caption": "Biodiversité"
+              },
+              {
+                "src": "/images/nid-oeuf.jpg",
+                "caption": "Biodiversité - nid de canne"
+              },
+              {
+                "src": "/images/papillon.jpg",
+                "caption": "Biodiversité"
+              },
+              {
+                "src": "/images/image-permaculture-objectifs-projets.jpg",
+                "caption": "Permaculture - Zones 1 à 5"
               }
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "hero": {
+      "title": "Photo Galleries"
+    },
+    "blocks": [
+      {
+        "type": "galleries",
+        "viewLabel": "View gallery",
+        "items": [
+          {
+            "title": "Pension Paddock Paradise"
           },
           {
-            "title": "Les chevaux et leurs humains",
-            "photos": [
-              {
-                "src": "/images/myriam-cheval.jpg"
-              },
-              {
-                "src": "/images/photo-myriam.jpg"
-              },
-              {
-                "src": "/images/julie-cheval.jpg"
-              },
-              {
-                "src": "/images/loane-cheval.jpg"
-              },
-              {
-                "src": "/images/simba-cheval.jpg"
-              },
-              {
-                "src": "/images/stacy-cheval.jpg"
-              }
-            ]
+            "title": "Mountain Trail — 25 obstacles"
           },
           {
-            "title": "La ferme et la nature",
-            "photos": [
-              {
-                "src": "/images/moutons.jpg"
-              },
-              {
-                "src": "/images/photo-kevin.jpg"
-              },
-              {
-                "src": "/images/photo-xavier.jpg"
-              },
-              {
-                "src": "/images/champs-foin.jpg"
-              },
-              {
-                "src": "/images/recolte-foin.jpg"
-              },
-              {
-                "src": "/images/champ-mais.jpg"
-              },
-              {
-                "src": "/images/bois.jpg"
-              },
-              {
-                "src": "/images/image-elevage-productions.jpg"
-              },
-              {
-                "src": "/images/jardin-permaculture.jpg"
-              },
-              {
-                "src": "/images/femme-serre-plantes.jpg"
-              },
-              {
-                "src": "/images/plantations.jpg"
-              },
-              {
-                "src": "/images/jeunes-arbres.jpg"
-              },
-              {
-                "src": "/images/chataigner.jpg"
-              },
-              {
-                "src": "/images/herisson.jpg"
-              },
-              {
-                "src": "/images/nid-oeuf.jpg"
-              },
-              {
-                "src": "/images/papillon.jpg"
-              },
-              {
-                "src": "/images/image-permaculture-objectifs-projets.jpg"
-              }
-            ]
+            "title": "Educating the young horse"
+          },
+          {
+            "title": "Horses and their people"
+          },
+          {
+            "title": "The farm and nature"
           }
         ]
       }
