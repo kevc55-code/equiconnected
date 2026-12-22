@@ -1,5 +1,29 @@
 {
   "label": "Mountain Trail",
+  "fr": {
+    "hero": {
+      "title": "Mountain Trail",
+      "intro": "Complicité et calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels."
+    },
+    "blocks": [
+      {
+        "type": "split",
+        "body": "Le Mountain Trail a été créé aux États-Unis en 2001 et importé en France en 2017.\n\nCette discipline a pour éthique la **complicité et le calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels et construits rencontrés en extérieur (ponts, passages d'eau, parcours de pierres...)**.\n\nL'objectif initial de ce sport est de préparer le cheval et le cavalier à la randonnée extérieure. Cependant, tous les styles d'équitation peuvent bénéficier de cette préparation mentale et physique, qui implique nécessairement les fondamentaux du travail au sol.\n\nPlus qu'une simple discipline, une séance de Mountain Trail est une véritable évaluation de la relation avec son cheval.\n\nLa pratique se déroule à pied, monté, accompagné, en longe, à droite, à cru, sans mors... En compétition, les catégories se distinguent en mini poney, jeune cheval, longues rênes ou Horse & Dog... Aucun niveau n'est requis pour les cavaliers, tous les équidés avec ou sans papiers peuvent participer.\n\nNous sommes membres de [MTHA France] qui propose un Mountain Trail respectueux d'une approche Horsemanship.",
+        "image": {
+          "src": "/images/photo-mountain-trail-017-4.jpg",
+          "caption": "Parcours d'obstacles naturels"
+        }
+      },
+      {
+        "type": "image",
+        "imageSide": "right",
+        "image": {
+          "src": "/images/mountain-trail-cheval.jpg",
+          "caption": "Franchissement d'un pont suspendu"
+        }
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Mountain Trail",
@@ -17,35 +41,7 @@
         "type": "image",
         "image": {
           "caption": "Crossing a bridge obstacle"
-        },
-        "items": [
-          {}
-        ]
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Mountain Trail",
-      "intro": "Complicité et calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels."
-    },
-    "blocks": [
-      {
-        "type": "split",
-        "body": "Le Mountain Trail a été créé aux États-Unis en 2001 et importé en France en 2017.\n\nCette discipline a pour éthique la **complicité et le calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels et construits rencontrés en extérieur (ponts, passages d'eau, parcours de pierres...)**.\n\nL'objectif initial de ce sport est de préparer le cheval et le cavalier à la randonnée extérieure. Cependant, tous les styles d'équitation peuvent bénéficier de cette préparation mentale et physique, qui implique nécessairement les fondamentaux du travail au sol.\n\nPlus qu'une simple discipline, une séance de Mountain Trail est une véritable évaluation de la relation avec son cheval.\n\nLa pratique se déroule à pied, monté, accompagné, en longe, à droite, à cru, sans mors... En compétition, les catégories se distinguent en mini poney, jeune cheval, longues rênes ou Horse & Dog... Aucun niveau n'est requis pour les cavaliers, tous les équidés avec ou sans papiers peuvent participer.\n\nNous sommes membres de [MTHA France](https://www.mtha.fr), qui propose un Mountain Trail respectueux d'une approche Horsemanship.",
-        "image": {
-          "caption": "Parcours d'obstacles naturels",
-          "src": "/images/photo-mountain-trail-017-4.jpg"
         }
-      },
-      {
-        "type": "image",
-        "image": {
-          "caption": "Franchissement d'un obstacle de type pont",
-          "src": "/images/cheval-traverse-riviere-2.jpg",
-          "ratio": "4/3"
-        },
-        "imageSide": "right"
       }
     ]
   },
