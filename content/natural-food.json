@@ -1,5 +1,56 @@
 {
-  "label": "Soins naturels — Alimentation",
+  "label": "Alimentation et soins naturels",
+  "fr": {
+    "hero": {
+      "title": "Alimentation et soins naturels",
+      "intro": "Nourrir et soigner en respectant les systèmes digestif et immunitaire du cheval"
+    },
+    "blocks": [
+      {
+        "type": "quotes",
+        "items": [
+          {
+            "eyebrow": "Amis - Liberté - Fourrage",
+            "lines": [
+              "Les trois piliers du bien-être équin",
+              "Sans le Fourrage, les deux autres piliers s'effondrent. Un cheval frustré de nourriture ne peut pas être apaisé, même entouré ou en liberté"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "/images/chevaux-foret.jpg",
+          "caption": "Chevaux en recherche de plantes"
+        }
+      },
+      {
+        "type": "text",
+        "heading": "Notre approche de l'alimentation et des soins naturels",
+        "body": "À l'état sauvage, les chevaux pâturent environ 16 heures par jour. De longues périodes sans s'alimenter perturbent leur digestion et peuvent entraîner des affections graves comme les ulcères ou les coliques.\n\nIls ont donc besoin d'un accès permanent à une alimentation principalement fibreuse telle que le foin qui peut être enrichie de feuilles, de fruits et d'écorces de certains arbres, par exemple. C'est ainsi que leur système digestif fonctionne et favorise une bonne santé intestinale et donc une bonne immunité. \n\nNous pensons qu'il est important de prendre soin de la santé de nos chevaux de la manière la plus naturelle possible. Notre approche se concentre sur une **alimentation naturelle variée** que les chevaux trouvent dans leur environnement. Si besoin, nous utilisons des **compléments naturels et biologiques, des plantes et l'homéopathie** par exemple pour favoriser l'équilibre (régulation parasitaire), le bien-être général, et même la guérison.\n\nNous n'utilisons des médicaments chimiques qu'en cas de nécessité absolue, préférant favoriser le bien-être de nos chevaux de manière douce et durable, en harmonie avec la nature. Cette approche naturelle aide nos chevaux à rester forts, équilibrés et heureux — exactement comme nous aimons les voir."
+      },
+      {
+        "type": "quotes",
+        "items": [
+          {
+            "eyebrow": "C'est plus que nourrir",
+            "lines": [
+              "Manger, c'est aussi se détendre, s'occuper, interagir",
+              "Un cheval passe 14 à 18 heures par jour à mastiquer à l'état naturel"
+            ]
+          },
+          {
+            "eyebrow": "Le rationnement",
+            "lines": [
+              "Je ne sais même pas ce que veut dire \"rationner\". Un cheval ne se \"gave\" pas de foin. Il s'auto-régule... à condition de ne pas en manquer",
+              "Quand il a connu la faim, il mange vite, par peur du manque"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Natural Food",
@@ -44,57 +95,6 @@
             "lines": [
               "I don't even know what \"rationing\" means. A horse doesn't \"gorge\" on hay. It self-regulates... as long as it never runs out.",
               "Once it has experienced hunger, it eats quickly, out of fear of scarcity."
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Alimentation Naturelle",
-      "intro": "Nourrir en respectant le rythme digestif naturel du cheval."
-    },
-    "blocks": [
-      {
-        "type": "quotes",
-        "items": [
-          {
-            "eyebrow": "Amis — Liberté — Fourrage",
-            "lines": [
-              "Les trois piliers du bien-être équin (même si cela ne suffit pas toujours à lui seul).",
-              "Sans le « Fourrage », les deux autres s'effondrent. Un cheval frustré de nourriture ne peut pas être apaisé, même entouré ou en liberté."
-            ]
-          }
-        ]
-      },
-      {
-        "type": "image",
-        "image": {
-          "caption": "Des chevaux qui broutent ensemble à l'ombre",
-          "src": "/images/chevaux-foret.jpg"
-        }
-      },
-      {
-        "type": "text",
-        "heading": "Notre approche de l'alimentation et des soins naturels",
-        "body": "À l'état sauvage, les chevaux pâturent environ 16 heures par jour. De longues périodes sans manger peuvent perturber leur digestion, pouvant entraîner des affections graves comme les ulcères ou les coliques.\n\nIls ont donc besoin d'un accès constant à une alimentation principalement fibreuse telle que le foin et la paille, qui peut être enrichie de feuilles et d'écorces de certains arbres, par exemple. C'est ainsi que leur système digestif fonctionne et favorise une bonne santé intestinale. Un apport régulier en fibres est essentiel à la fois pour leur santé physique et leur bien-être général.\n\nNous pensons qu'il est important de prendre soin de la santé de nos chevaux de la manière la plus naturelle possible. Notre approche se concentre sur une **alimentation naturelle**, complétée si besoin par des soins doux et holistiques qui travaillent en harmonie avec le corps. Nous utilisons des **compléments naturels et biologiques, des plantes et l'homéopathie** pour favoriser l'équilibre (régulation parasitaire), le bien-être général, et même la guérison.\n\nNous n'utilisons des médicaments chimiques qu'en cas de nécessité absolue, préférant favoriser le bien-être de nos chevaux de manière douce et durable, en harmonie avec la nature. Cette approche naturelle aide nos chevaux à rester forts, équilibrés et heureux — exactement comme nous aimons les voir."
-      },
-      {
-        "type": "quotes",
-        "items": [
-          {
-            "eyebrow": "C'est plus que nourrir",
-            "lines": [
-              "Manger, c'est aussi se détendre, s'occuper, interagir.",
-              "Un cheval passe 14 à 18 heures par jour à mastiquer à l'état naturel."
-            ]
-          },
-          {
-            "eyebrow": "Le rationnement",
-            "lines": [
-              "Je ne sais même pas ce que veut dire « rationner ». Un cheval ne se « gave » pas de foin. Il s'autorégule... à condition de ne jamais en manquer.",
-              "Quand il a connu la faim, il mange vite, par peur du manque."
             ]
           }
         ]
