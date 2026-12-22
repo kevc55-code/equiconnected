@@ -18,8 +18,9 @@
         "type": "image",
         "imageSide": "right",
         "image": {
-          "src": "/images/mountain-trail-cheval.jpg",
-          "caption": "Franchissement d'un pont suspendu"
+          "src": "/images/photo-mountain-trail-015.jpg",
+          "caption": "Franchissement d'un pont étroit",
+          "ratio": "16/9"
         }
       }
     ]
