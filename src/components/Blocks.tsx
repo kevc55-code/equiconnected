@@ -7,7 +7,7 @@ import Team from './Team'
 import { Markdown } from '@/lib/markdown'
 import { getDictionary } from '@/lib/dictionary'
 import type { Block } from '@/lib/content'
-import type { Locale } from '@/lib/i18n'
+import { cmsLink, type Locale } from '@/lib/i18n'
 
 function BlockView({ block, locale }: { block: Block; locale: Locale }) {
   const t = getDictionary(locale)
@@ -87,7 +87,7 @@ function BlockView({ block, locale }: { block: Block; locale: Locale }) {
               return card.href ? (
                 <Link
                   key={card.title}
-                  href={`/${locale}${card.href}`}
+                  {...cmsLink(locale, card.href)}
                   className="block rounded-lg border border-ink/10 p-6 hover:border-brand hover:shadow-md transition-all"
                 >
                   {inner}

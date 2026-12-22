@@ -10,6 +10,14 @@ export const localeNames: Record<Locale, string> = {
   de: 'DE',
 }
 
+// Links typed in Pages CMS: a page of this site ("/mountain-trail") or the
+// full address of another site, which opens in a new tab.
+export function cmsLink(locale: Locale, href: string) {
+  return /^https?:\/\//.test(href)
+    ? { href, target: '_blank', rel: 'noopener noreferrer' }
+    : { href: `/${locale}${href}` }
+}
+
 export function localizePath(locale: Locale, path: string): string {
   return `/${locale}${path === '/' ? '' : path}`
 }

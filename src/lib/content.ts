@@ -1,5 +1,6 @@
 import fs from 'fs'
 import path from 'path'
+import { sameBlocks, sameList } from './align.mjs'
 import type { Locale } from './i18n'
 
 export type Img = { src?: string; caption?: string; ratio?: string }
@@ -44,12 +45,26 @@ export function getContent(locale: Locale, slug: string): PageContent {
   const file = path.join(process.cwd(), 'content', `${slug}.json`)
   const data = JSON.parse(fs.readFileSync(file, 'utf-8'))
   const content = data[locale]
-  if (locale !== 'fr' && data.fr) inheritImages(content, data.fr)
+  if (locale !== 'fr' && data.fr) {
+    fallBackToFrench(content, data.fr)
+    inheritImages(content, data.fr)
+  }
   // Top-level photo gallery, shared across all locales
   if (Array.isArray(data.photos) && data.photos.length > 0) {
     content.photos = data.photos.filter((p: Img) => p?.src)
   }
   return content
+}
+
+// A translation that no longer matches the French page shows the French
+// version until it is translated: the whole list of blocks if blocks were
+// added, removed or moved, otherwise only the block whose list differs.
+function fallBackToFrench(target: PageContent, source: PageContent) {
+  const sBlocks = source.blocks ?? []
+  const tBlocks = target.blocks ?? []
+  target.blocks = structuredClone(
+    sameBlocks(sBlocks, tBlocks) ? tBlocks.map((tb, i) => (sameList(sBlocks[i], tb) ? tb : sBlocks[i])) : sBlocks,
+  )
 }
 
 // Photos and visual layout are managed once, on the French section; other

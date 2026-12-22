@@ -3,7 +3,7 @@ import ImagePlaceholder from '@/components/ImagePlaceholder'
 import Blocks from '@/components/Blocks'
 import SmartImage from '@/components/SmartImage'
 import { getContent } from '@/lib/content'
-import type { Locale } from '@/lib/i18n'
+import { cmsLink, type Locale } from '@/lib/i18n'
 import { pageMetadata, SITE_NAME, tagline } from '@/lib/metadata'
 
 export function generateMetadata({ params }: { params: { locale: Locale } }) {
@@ -29,7 +29,7 @@ export default function HomePage({ params }: { params: { locale: Locale } }) {
           {(content.quickLinks ?? []).map((link) => (
             <Link
               key={link.href}
-              href={`/${params.locale}${link.href}`}
+              {...cmsLink(params.locale, link.href)}
               className="bg-brand hover:bg-brand-dark transition-colors text-white text-sm font-semibold px-5 py-2.5 rounded shadow-md"
             >
               {link.label}

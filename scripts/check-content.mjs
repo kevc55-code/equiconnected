@@ -4,20 +4,21 @@
 // must have the same blocks, in the same order, with the same number of
 // items (cards, team members, events, galleries...).
 //
-// Run by `npm run build:site` before every build. A mismatch stops the
-// deploy, so the live site stays on its last good version, and the person
-// who saved gets GitHub's failed-run email with the report below.
+// Run by `npm run build:site` before every build. A mismatch is only a
+// warning: the site shows the French version of that part until it is
+// translated (see src/lib/content.ts). Only a missing language section,
+// which would break the page, stops the deploy.
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { LIST_KEY, sameList } from '../src/lib/align.mjs'
 
 const dir = process.argv[2] ?? 'content'
 const LANGS = ['fr', 'en', 'de']
 const NAMES = { fr: 'français', en: 'anglais', de: 'allemand' }
-const LIST_KEY = { cards: 'items', quotes: 'items', events: 'items', galleries: 'items', team: 'members' }
 const problems = []
 
-function report(file, label, fr, en) {
-  problems.push({ file, label, fr, en })
+function report(file, label, fr, en, blocking = false) {
+  problems.push({ file, label, fr, en, blocking })
 }
 
 for (const file of readdirSync(dir).filter((f) => f.endsWith('.json') && f !== 'settings.json').sort()) {
@@ -25,7 +26,7 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith('.json') && f !== '
   const label = data.label || file
   const missing = LANGS.filter((l) => !data[l])
   if (missing.length) {
-    report(file, label, `Section manquante : ${missing.map((l) => NAMES[l]).join(', ')}.`, `Missing section: ${missing.join(', ')}.`)
+    report(file, label, `Section manquante : ${missing.map((l) => NAMES[l]).join(', ')}.`, `Missing section: ${missing.join(', ')}.`, true)
     continue
   }
   const base = data.fr.blocks ?? []
@@ -51,20 +52,20 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith('.json') && f !== '
         )
         return
       }
-      // Only block types that really use a list are compared; the CMS form
-      // can leave stray empty lists on other block types, which are ignored.
-      const listKey = LIST_KEY[block.type]
-      for (const key of listKey ? [listKey] : []) {
+      if (!sameList(block, other)) {
+        const key = LIST_KEY[block.type]
         const a = block[key]?.length ?? 0
         const b = other[key]?.length ?? 0
-        if (a !== b) {
-          report(
-            file,
-            label,
-            `Bloc n°${i + 1} (${block.type}) : ${a} élément(s) en français, ${b} en ${NAMES[lang]} (${key}). Même nombre, même ordre.`,
-            `Block #${i + 1} (${block.type}): ${a} item(s) in French, ${b} in ${lang} (${key}). Same count, same order.`,
-          )
-        }
+        report(
+          file,
+          label,
+          a === b
+            ? `Bloc n°${i + 1} (${block.type}) : les noms ne sont pas les mêmes en français et en ${NAMES[lang]}.`
+            : `Bloc n°${i + 1} (${block.type}) : ${a} élément(s) en français, ${b} en ${NAMES[lang]} (${key}). Même nombre, même ordre.`,
+          a === b
+            ? `Block #${i + 1} (${block.type}): the names differ between French and ${lang}.`
+            : `Block #${i + 1} (${block.type}): ${a} item(s) in French, ${b} in ${lang} (${key}). Same count, same order.`,
+        )
       }
     })
   }
@@ -79,11 +80,13 @@ console.error('\ncheck-content: les langues ne sont pas alignées / languages ar
 for (const p of problems) {
   console.error(`  ✗ ${p.label} (${p.file})\n      ${p.fr}\n      ${p.en}\n`)
   if (process.env.GITHUB_ACTIONS) {
-    console.error(`::error file=${join(dir, p.file).replace(/\\/g, '/')},title=Langues non alignées / Languages out of step::${p.fr} — ${p.en}`)
+    console.error(`::${p.blocking ? 'error' : 'warning'} file=${join(dir, p.file).replace(/\\/g, '/')},title=Langues non alignées / Languages out of step::${p.fr} — ${p.en}`)
   }
 }
+const blocked = problems.some((p) => p.blocking)
 console.error(
-  'Le site en ligne reste inchangé tant que ce n\'est pas corrigé. / The live site stays unchanged until this is fixed.\n' +
-    'Corrigez la page dans le CMS puis enregistrez de nouveau. / Fix the page in the CMS, then save again.\n',
+  blocked
+    ? 'Le site en ligne reste inchangé tant qu\'une section manque. / The live site stays unchanged while a section is missing.\n'
+    : 'Le site est publié ; ces parties s\'affichent en français en attendant leur traduction. / The site is published; these parts show in French until they are translated.\n',
 )
-process.exit(1)
+process.exit(blocked ? 1 : 0)
