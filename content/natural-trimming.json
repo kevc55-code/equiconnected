@@ -1,5 +1,35 @@
 {
   "label": "Soins naturels — Parage naturel",
+  "fr": {
+    "hero": {
+      "title": "Parage Naturel",
+      "intro": "Un programme de soin des sabots holistique fondé sur le modèle du cheval sauvage."
+    },
+    "blocks": [
+      {
+        "type": "blockquote",
+        "text": "Il est important de comprendre que les chevaux sauvages et tous les chevaux domestiques, où qu'ils se trouvent, sont en fait tous des Equus caballus. Ce qui s'applique dans la nature s'applique aussi aux chevaux élevés par l'humain. La seule différence entre eux réside dans la nature de leur vécu.",
+        "author": "Jaime Jackson"
+      },
+      {
+        "type": "text",
+        "body": "Le parage naturel (Natural Hoof Care, NHC) propose un programme de soin des sabots holistique conçu pour obtenir une santé et une longévité optimales des sabots dans un environnement de vie naturel, comme le **Paddock Paradise (PP)**, un système de suivi unique. Un PP reproduit le mode de vie naturel du cheval, y compris pour ses sabots.\n\nLes recommandations pour un hébergement naturel du cheval suivent le modèle du cheval sauvage. La santé d'un cheval se reflète dans ses sabots, et des résultats optimaux ne peuvent être obtenus qu'en naturalisant la vie de nos chevaux en leur offrant une « alimentation raisonnablement naturelle », proche de ce qu'ils trouveraient à l'état sauvage. Cela signifie éviter les aliments et médicaments — qui perturbent leur système digestif plutôt fragile — directement responsables de coliques et de fourbure, ainsi que les méthodes d'équitation et de dressage nuisibles car elles violent les allures naturelles du cheval."
+      },
+      {
+        "type": "text",
+        "heading": "Bon à savoir",
+        "body": "**L'importance du pied nu — le mécanisme**\n\nLorsqu'un cheval pose son sabot au sol, la paroi conique du sabot se dilate ; lorsqu'il le lève, le sabot reprend sa forme fermée. Cette expansion et cette compression agissent comme une pompe, un phénomène appelé « mécanisme du sabot ». Le sang est ainsi pompé à travers le sabot, ce qui est essentiel à l'irrigation sanguine de tout le membre du cheval, jusqu'au cœur, garantissant sa longévité.\n\nLe sabot est très important pour un cheval. C'est pourquoi il bénéficie d'une très bonne irrigation sanguine. La croissance, l'entretien et la guérison de tous les tissus du sabot dépendent fortement d'un apport continu de nutriments par le sang.\n\nOn estime qu'environ un litre de sang est pompé à travers les sabots en cinq étapes.\n\n**L'irrigation sanguine du sabot est fortement perturbée chez de nombreux chevaux domestiques en raison**\n\n- **D'un manque d'exercice.** Le mécanisme du sabot ne fonctionne que lorsque le cheval marche (pieds nus). Lorsqu'un cheval est immobile, il n'y a pas d'action de pompage, et les déchets/toxines transportés par le système lymphatique sont pratiquement éliminés. Les chevaux sauvages ne restent jamais immobiles longtemps, contrairement aux chevaux au box.\n- **D'une forme de sabot incorrecte.** Les chevaux sont souvent parés dans une forme qui ne correspond pas à ce que la nature a prévu. Presque tout écart par rapport à la forme naturelle du sabot perturbe sa fonction."
+      },
+      {
+        "type": "image",
+        "image": {
+          "src": "/images/IMG_5682 (2).jpg",
+          "caption": "Parage pieds nus en cours",
+          "ratio": "16/8"
+        }
+      }
+    ]
+  },
   "en": {
     "hero": {
       "title": "Natural Trimming",
@@ -24,35 +54,6 @@
         "type": "image",
         "image": {
           "caption": "Barefoot trim in progress"
-        }
-      }
-    ]
-  },
-  "fr": {
-    "hero": {
-      "title": "Parage Naturel",
-      "intro": "Un programme de soin des sabots holistique fondé sur le modèle du cheval sauvage."
-    },
-    "blocks": [
-      {
-        "type": "blockquote",
-        "text": "Il est important de comprendre que les chevaux sauvages et tous les chevaux domestiques, où qu'ils se trouvent, sont en fait tous des Equus caballus. Ce qui s'applique dans la nature s'applique aussi aux chevaux élevés par l'humain. La seule différence entre eux réside dans la nature de leur vécu.",
-        "author": "Jaime Jackson"
-      },
-      {
-        "type": "text",
-        "body": "Le parage naturel (Natural Hoof Care, NHC) propose un programme de soin des sabots holistique conçu pour obtenir une santé et une longévité optimales des sabots dans un environnement de vie naturel, comme le **Paddock Paradise (PP)**, un système de suivi unique. Un PP reproduit le mode de vie naturel du cheval, y compris pour ses sabots.\n\nLes recommandations pour un hébergement naturel du cheval suivent le modèle du cheval sauvage. La santé d'un cheval se reflète dans ses sabots, et des résultats optimaux ne peuvent être obtenus qu'en naturalisant la vie de nos chevaux en leur offrant une « alimentation raisonnablement naturelle », proche de ce qu'ils trouveraient à l'état sauvage. Cela signifie éviter les aliments et médicaments — qui perturbent leur système digestif plutôt fragile — directement responsables de coliques et de fourbure, ainsi que les méthodes d'équitation et de dressage nuisibles car elles violent les allures naturelles du cheval."
-      },
-      {
-        "type": "text",
-        "heading": "Bon à savoir",
-        "body": "**L'importance du pied nu — le mécanisme**\n\nLorsqu'un cheval pose son sabot au sol, la paroi conique du sabot se dilate ; lorsqu'il le lève, le sabot reprend sa forme fermée. Cette expansion et cette compression agissent comme une pompe, un phénomène appelé « mécanisme du sabot ». Le sang est ainsi pompé à travers le sabot, ce qui est essentiel à l'irrigation sanguine de tout le membre du cheval, jusqu'au cœur, garantissant sa longévité.\n\nLe sabot est très important pour un cheval. C'est pourquoi il bénéficie d'une très bonne irrigation sanguine. La croissance, l'entretien et la guérison de tous les tissus du sabot dépendent fortement d'un apport continu de nutriments par le sang.\n\nOn estime qu'environ un litre de sang est pompé à travers les sabots en cinq étapes.\n\n**L'irrigation sanguine du sabot est fortement perturbée chez de nombreux chevaux domestiques en raison**\n\n- **D'un manque d'exercice.** Le mécanisme du sabot ne fonctionne que lorsque le cheval marche (pieds nus). Lorsqu'un cheval est immobile, il n'y a pas d'action de pompage, et les déchets/toxines transportés par le système lymphatique sont pratiquement éliminés. Les chevaux sauvages ne restent jamais immobiles longtemps, contrairement aux chevaux au box.\n- **D'une forme de sabot incorrecte.** Les chevaux sont souvent parés dans une forme qui ne correspond pas à ce que la nature a prévu. Presque tout écart par rapport à la forme naturelle du sabot perturbe sa fonction."
-      },
-      {
-        "type": "image",
-        "image": {
-          "caption": "Parage pieds nus en cours",
-          "ratio": "16/8"
         }
       }
     ]
